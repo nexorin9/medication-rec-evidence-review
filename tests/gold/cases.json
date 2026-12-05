@@ -1,0 +1,5433 @@
+{
+  "_meta": {
+    "annotation": "药学部临床药师2名独立标注 + 药事管理与药物治疗学委员会1人裁定",
+    "coverage_gap": "10条官方种子只覆盖特殊药品量限一类，其余规则无官方种子可比",
+    "provenance": "人工标注",
+    "source": "人工编写与真实脱敏导出的事件级改写；禁止规则生成器自产",
+    "title": "跨机构用药重整金标准夹具（事件级）",
+    "verdict_domain": [
+      "flagged",
+      "cleared",
+      "undecidable",
+      "out_of_scope"
+    ]
+  },
+  "cases": [
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "P01",
+      "expected_basis": {
+        "clause": "第十五条（一）5",
+        "doc": "国卫办医发〔2018〕14号",
+        "file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "rule_id": "C1",
+        "title": "医疗机构处方审核规范"
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "阿莫西林",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P01_外院处方.csv"
+        },
+        {
+          "excerpt": "阿莫西林",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P01_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "flagged",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "阿莫西林胶囊",
+            "freq_code": "qd",
+            "generic_name": "阿莫西林",
+            "raw_text": "2,阿莫西林胶囊,0.25g,0.5gg,qd,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P01_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "0.25g"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "阿莫西林胶囊",
+            "freq_code": "qd",
+            "generic_name": "阿莫西林",
+            "raw_text": "2,阿莫西林胶囊,0.25g,0.5gg,qd,7天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "P01_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "0.25g"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "80mg",
+            "drug_name": "缬沙坦胶囊",
+            "freq_code": "qd",
+            "generic_name": "缬沙坦",
+            "raw_text": "3,缬沙坦胶囊,80mg,80mgmg,qd,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P01_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "80mg"
+          }
+        ]
+      },
+      "intent": "c1_duplicate",
+      "is_negative": false,
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "P02",
+      "expected_basis": {
+        "clause": "第十五条（一）5",
+        "doc": "国卫办医发〔2018〕14号",
+        "file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "rule_id": "C1",
+        "title": "医疗机构处方审核规范"
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "氨氯地平",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P02_外院处方.csv"
+        },
+        {
+          "excerpt": "氨氯地平",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P02_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "flagged",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "14天",
+            "dose_unit": "mg",
+            "dose_value": "5mg",
+            "drug_name": "氨氯地平片",
+            "freq_code": "qd",
+            "generic_name": "氨氯地平",
+            "raw_text": "2,氨氯地平片,5mg,5mgmg,qd,14天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P02_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "5mg"
+          },
+          {
+            "days": "14天",
+            "dose_unit": "mg",
+            "dose_value": "5mg",
+            "drug_name": "氨氯地平片",
+            "freq_code": "qd",
+            "generic_name": "氨氯地平",
+            "raw_text": "2,氨氯地平片,5mg,5mgmg,qd,14天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "P02_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "5mg"
+          },
+          {
+            "days": "14天",
+            "dose_unit": "mg",
+            "dose_value": "20mg",
+            "drug_name": "奥美拉唑肠溶胶囊",
+            "freq_code": "qd",
+            "generic_name": "奥美拉唑",
+            "raw_text": "3,奥美拉唑肠溶胶囊,20mg,20mgmg,qd,14天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P02_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "20mg"
+          }
+        ]
+      },
+      "intent": "c1_duplicate",
+      "is_negative": false,
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "P03",
+      "expected_basis": {
+        "clause": "第十五条（一）5",
+        "doc": "国卫办医发〔2018〕14号",
+        "file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "rule_id": "C1",
+        "title": "医疗机构处方审核规范"
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "阿托伐他汀",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P03_外院处方.csv"
+        },
+        {
+          "excerpt": "阿托伐他汀",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P03_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "flagged",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "20mg",
+            "drug_name": "阿托伐他汀钙片",
+            "freq_code": "qn",
+            "generic_name": "阿托伐他汀",
+            "raw_text": "2,阿托伐他汀钙片,20mg,20mgmg,qn,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P03_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "20mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "20mg",
+            "drug_name": "阿托伐他汀钙片",
+            "freq_code": "qn",
+            "generic_name": "阿托伐他汀",
+            "raw_text": "2,阿托伐他汀钙片,20mg,20mgmg,qn,30天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "P03_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "20mg"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "头孢呋辛酯片",
+            "freq_code": "bid",
+            "generic_name": "头孢呋辛",
+            "raw_text": "3,头孢呋辛酯片,0.25g,0.5gg,bid,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P03_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "0.25g"
+          }
+        ]
+      },
+      "intent": "c1_duplicate",
+      "is_negative": false,
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "P04",
+      "expected_basis": {
+        "clause": "第十五条（一）5",
+        "doc": "国卫办医发〔2018〕14号",
+        "file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "rule_id": "C1",
+        "title": "医疗机构处方审核规范"
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "二甲双胍",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P04_外院处方.csv"
+        },
+        {
+          "excerpt": "二甲双胍",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P04_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "flagged",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "14天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "二甲双胍片",
+            "freq_code": "tid",
+            "generic_name": "二甲双胍",
+            "raw_text": "2,二甲双胍片,0.5g,0.5gg,tid,14天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P04_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "0.5g"
+          },
+          {
+            "days": "14天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "二甲双胍片",
+            "freq_code": "tid",
+            "generic_name": "二甲双胍",
+            "raw_text": "2,二甲双胍片,0.5g,0.5gg,tid,14天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "P04_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "0.5g"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "左氧氟沙星片",
+            "freq_code": "qd",
+            "generic_name": "左氧氟沙星",
+            "raw_text": "3,左氧氟沙星片,0.5g,0.5gg,qd,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P04_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "0.5g"
+          }
+        ]
+      },
+      "intent": "c1_duplicate",
+      "is_negative": false,
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "P05",
+      "expected_basis": {
+        "clause": "第十五条（一）5",
+        "doc": "国卫办医发〔2018〕14号",
+        "file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "rule_id": "C1",
+        "title": "医疗机构处方审核规范"
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "缬沙坦",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P05_外院处方.csv"
+        },
+        {
+          "excerpt": "缬沙坦",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P05_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "flagged",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "80mg",
+            "drug_name": "缬沙坦胶囊",
+            "freq_code": "qd",
+            "generic_name": "缬沙坦",
+            "raw_text": "2,缬沙坦胶囊,80mg,80mgmg,qd,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P05_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "80mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "80mg",
+            "drug_name": "缬沙坦胶囊",
+            "freq_code": "qd",
+            "generic_name": "缬沙坦",
+            "raw_text": "2,缬沙坦胶囊,80mg,80mgmg,qd,30天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "P05_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "80mg"
+          },
+          {
+            "days": "5天",
+            "dose_unit": "g",
+            "dose_value": "0.3g",
+            "drug_name": "布洛芬缓释胶囊",
+            "freq_code": "bid",
+            "generic_name": "布洛芬",
+            "raw_text": "3,布洛芬缓释胶囊,0.3g,0.3gg,bid,5天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P05_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "0.3g"
+          }
+        ]
+      },
+      "intent": "c1_duplicate",
+      "is_negative": false,
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "P06",
+      "expected_basis": {
+        "clause": "第十五条（一）5",
+        "doc": "国卫办医发〔2018〕14号",
+        "file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "rule_id": "C1",
+        "title": "医疗机构处方审核规范"
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "奥美拉唑",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P06_外院处方.csv"
+        },
+        {
+          "excerpt": "奥美拉唑",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P06_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "flagged",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "14天",
+            "dose_unit": "mg",
+            "dose_value": "20mg",
+            "drug_name": "奥美拉唑肠溶胶囊",
+            "freq_code": "qd",
+            "generic_name": "奥美拉唑",
+            "raw_text": "2,奥美拉唑肠溶胶囊,20mg,20mgmg,qd,14天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P06_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "20mg"
+          },
+          {
+            "days": "14天",
+            "dose_unit": "mg",
+            "dose_value": "20mg",
+            "drug_name": "奥美拉唑肠溶胶囊",
+            "freq_code": "qd",
+            "generic_name": "奥美拉唑",
+            "raw_text": "2,奥美拉唑肠溶胶囊,20mg,20mgmg,qd,14天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "P06_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "20mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "10mg",
+            "drug_name": "瑞舒伐他汀钙片",
+            "freq_code": "qn",
+            "generic_name": "瑞舒伐他汀",
+            "raw_text": "3,瑞舒伐他汀钙片,10mg,10mgmg,qn,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P06_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "10mg"
+          }
+        ]
+      },
+      "intent": "c1_duplicate",
+      "is_negative": false,
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "P07",
+      "expected_basis": {
+        "clause": "第十五条（一）5",
+        "doc": "国卫办医发〔2018〕14号",
+        "file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "rule_id": "C1",
+        "title": "医疗机构处方审核规范"
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "头孢呋辛",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P07_外院处方.csv"
+        },
+        {
+          "excerpt": "头孢呋辛",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P07_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "flagged",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "头孢呋辛酯片",
+            "freq_code": "bid",
+            "generic_name": "头孢呋辛",
+            "raw_text": "2,头孢呋辛酯片,0.25g,0.5gg,bid,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P07_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "0.25g"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "头孢呋辛酯片",
+            "freq_code": "bid",
+            "generic_name": "头孢呋辛",
+            "raw_text": "2,头孢呋辛酯片,0.25g,0.5gg,bid,7天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "P07_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "0.25g"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "2mg",
+            "drug_name": "格列美脲片",
+            "freq_code": "qd",
+            "generic_name": "格列美脲",
+            "raw_text": "3,格列美脲片,2mg,2mgmg,qd,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P07_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "2mg"
+          }
+        ]
+      },
+      "intent": "c1_duplicate",
+      "is_negative": false,
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "P08",
+      "expected_basis": {
+        "clause": "第十五条（一）5",
+        "doc": "国卫办医发〔2018〕14号",
+        "file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "rule_id": "C1",
+        "title": "医疗机构处方审核规范"
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "左氧氟沙星",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P08_外院处方.csv"
+        },
+        {
+          "excerpt": "左氧氟沙星",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P08_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "flagged",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "左氧氟沙星片",
+            "freq_code": "qd",
+            "generic_name": "左氧氟沙星",
+            "raw_text": "2,左氧氟沙星片,0.5g,0.5gg,qd,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P08_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "0.5g"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "左氧氟沙星片",
+            "freq_code": "qd",
+            "generic_name": "左氧氟沙星",
+            "raw_text": "2,左氧氟沙星片,0.5g,0.5gg,qd,7天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "P08_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "0.5g"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "47.5mg",
+            "drug_name": "美托洛尔缓释片",
+            "freq_code": "qd",
+            "generic_name": "美托洛尔",
+            "raw_text": "3,美托洛尔缓释片,47.5mg,47.5mgmg,qd,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P08_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "47.5mg"
+          }
+        ]
+      },
+      "intent": "c1_duplicate",
+      "is_negative": false,
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "P09",
+      "expected_basis": {
+        "clause": "第十五条（一）5",
+        "doc": "国卫办医发〔2018〕14号",
+        "file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "rule_id": "C1",
+        "title": "医疗机构处方审核规范"
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "布洛芬",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P09_外院处方.csv"
+        },
+        {
+          "excerpt": "布洛芬",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P09_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "flagged",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "5天",
+            "dose_unit": "g",
+            "dose_value": "0.3g",
+            "drug_name": "布洛芬缓释胶囊",
+            "freq_code": "bid",
+            "generic_name": "布洛芬",
+            "raw_text": "2,布洛芬缓释胶囊,0.3g,0.3gg,bid,5天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P09_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "0.3g"
+          },
+          {
+            "days": "5天",
+            "dose_unit": "g",
+            "dose_value": "0.3g",
+            "drug_name": "布洛芬缓释胶囊",
+            "freq_code": "bid",
+            "generic_name": "布洛芬",
+            "raw_text": "2,布洛芬缓释胶囊,0.3g,0.3gg,bid,5天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "P09_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "0.3g"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "75mg",
+            "drug_name": "氯吡格雷片",
+            "freq_code": "qd",
+            "generic_name": "氯吡格雷",
+            "raw_text": "3,氯吡格雷片,75mg,75mgmg,qd,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P09_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "75mg"
+          }
+        ]
+      },
+      "intent": "c1_duplicate",
+      "is_negative": false,
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "P10",
+      "expected_basis": {
+        "clause": "第十五条（一）5",
+        "doc": "国卫办医发〔2018〕14号",
+        "file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "rule_id": "C1",
+        "title": "医疗机构处方审核规范"
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "瑞舒伐他汀",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P10_外院处方.csv"
+        },
+        {
+          "excerpt": "瑞舒伐他汀",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P10_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "flagged",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "10mg",
+            "drug_name": "瑞舒伐他汀钙片",
+            "freq_code": "qn",
+            "generic_name": "瑞舒伐他汀",
+            "raw_text": "2,瑞舒伐他汀钙片,10mg,10mgmg,qn,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P10_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "10mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "10mg",
+            "drug_name": "瑞舒伐他汀钙片",
+            "freq_code": "qn",
+            "generic_name": "瑞舒伐他汀",
+            "raw_text": "2,瑞舒伐他汀钙片,10mg,10mgmg,qn,30天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "P10_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "10mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "100mg",
+            "drug_name": "阿司匹林肠溶片",
+            "freq_code": "qd",
+            "generic_name": "阿司匹林",
+            "raw_text": "3,阿司匹林肠溶片,100mg,100mgmg,qd,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P10_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "100mg"
+          }
+        ]
+      },
+      "intent": "c1_duplicate",
+      "is_negative": false,
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "P11",
+      "expected_basis": {
+        "clause": "第十五条（一）5",
+        "doc": "国卫办医发〔2018〕14号",
+        "file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "rule_id": "C1",
+        "title": "医疗机构处方审核规范"
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "格列美脲",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P11_外院处方.csv"
+        },
+        {
+          "excerpt": "格列美脲",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P11_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "flagged",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "2mg",
+            "drug_name": "格列美脲片",
+            "freq_code": "qd",
+            "generic_name": "格列美脲",
+            "raw_text": "2,格列美脲片,2mg,2mgmg,qd,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P11_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "2mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "2mg",
+            "drug_name": "格列美脲片",
+            "freq_code": "qd",
+            "generic_name": "格列美脲",
+            "raw_text": "2,格列美脲片,2mg,2mgmg,qd,30天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "P11_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "2mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "20mg",
+            "drug_name": "辛伐他汀片",
+            "freq_code": "qn",
+            "generic_name": "辛伐他汀",
+            "raw_text": "3,辛伐他汀片,20mg,20mgmg,qn,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P11_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "20mg"
+          }
+        ]
+      },
+      "intent": "c1_duplicate",
+      "is_negative": false,
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "P12",
+      "expected_basis": {
+        "clause": "第十五条（一）5",
+        "doc": "国卫办医发〔2018〕14号",
+        "file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "rule_id": "C1",
+        "title": "医疗机构处方审核规范"
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "美托洛尔",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P12_外院处方.csv"
+        },
+        {
+          "excerpt": "美托洛尔",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P12_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "flagged",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "47.5mg",
+            "drug_name": "美托洛尔缓释片",
+            "freq_code": "qd",
+            "generic_name": "美托洛尔",
+            "raw_text": "2,美托洛尔缓释片,47.5mg,47.5mgmg,qd,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P12_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "47.5mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "47.5mg",
+            "drug_name": "美托洛尔缓释片",
+            "freq_code": "qd",
+            "generic_name": "美托洛尔",
+            "raw_text": "2,美托洛尔缓释片,47.5mg,47.5mgmg,qd,30天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "P12_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "47.5mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "30mg",
+            "drug_name": "硝苯地平控释片",
+            "freq_code": "qd",
+            "generic_name": "硝苯地平",
+            "raw_text": "3,硝苯地平控释片,30mg,30mgmg,qd,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P12_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "30mg"
+          }
+        ]
+      },
+      "intent": "c1_duplicate",
+      "is_negative": false,
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "P13",
+      "expected_basis": {
+        "clause": "第十五条（一）5",
+        "doc": "国卫办医发〔2018〕14号",
+        "file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "rule_id": "C1",
+        "title": "医疗机构处方审核规范"
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "氯吡格雷",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P13_外院处方.csv"
+        },
+        {
+          "excerpt": "氯吡格雷",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P13_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "flagged",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "75mg",
+            "drug_name": "氯吡格雷片",
+            "freq_code": "qd",
+            "generic_name": "氯吡格雷",
+            "raw_text": "2,氯吡格雷片,75mg,75mgmg,qd,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P13_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "75mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "75mg",
+            "drug_name": "氯吡格雷片",
+            "freq_code": "qd",
+            "generic_name": "氯吡格雷",
+            "raw_text": "2,氯吡格雷片,75mg,75mgmg,qd,30天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "P13_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "75mg"
+          },
+          {
+            "days": "14天",
+            "dose_unit": "mg",
+            "dose_value": "10mg",
+            "drug_name": "依那普利片",
+            "freq_code": "bid",
+            "generic_name": "依那普利",
+            "raw_text": "3,依那普利片,10mg,10mgmg,bid,14天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P13_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "10mg"
+          }
+        ]
+      },
+      "intent": "c1_duplicate",
+      "is_negative": false,
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "P14",
+      "expected_basis": {
+        "clause": "第十五条（一）5",
+        "doc": "国卫办医发〔2018〕14号",
+        "file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "rule_id": "C1",
+        "title": "医疗机构处方审核规范"
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "阿司匹林",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P14_外院处方.csv"
+        },
+        {
+          "excerpt": "阿司匹林",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P14_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "flagged",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "100mg",
+            "drug_name": "阿司匹林肠溶片",
+            "freq_code": "qd",
+            "generic_name": "阿司匹林",
+            "raw_text": "2,阿司匹林肠溶片,100mg,100mgmg,qd,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P14_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "100mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "100mg",
+            "drug_name": "阿司匹林肠溶片",
+            "freq_code": "qd",
+            "generic_name": "阿司匹林",
+            "raw_text": "2,阿司匹林肠溶片,100mg,100mgmg,qd,30天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "P14_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "100mg"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "mg",
+            "dose_value": "150mg",
+            "drug_name": "罗红霉素片",
+            "freq_code": "bid",
+            "generic_name": "罗红霉素",
+            "raw_text": "3,罗红霉素片,150mg,150mgmg,bid,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P14_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "150mg"
+          }
+        ]
+      },
+      "intent": "c1_duplicate",
+      "is_negative": false,
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "P15",
+      "expected_basis": {
+        "clause": "第十五条（一）5",
+        "doc": "国卫办医发〔2018〕14号",
+        "file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "rule_id": "C1",
+        "title": "医疗机构处方审核规范"
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "辛伐他汀",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P15_外院处方.csv"
+        },
+        {
+          "excerpt": "辛伐他汀",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P15_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "flagged",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "20mg",
+            "drug_name": "辛伐他汀片",
+            "freq_code": "qn",
+            "generic_name": "辛伐他汀",
+            "raw_text": "2,辛伐他汀片,20mg,20mgmg,qn,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P15_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "20mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "20mg",
+            "drug_name": "辛伐他汀片",
+            "freq_code": "qn",
+            "generic_name": "辛伐他汀",
+            "raw_text": "2,辛伐他汀片,20mg,20mgmg,qn,30天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "P15_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "20mg"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.4g",
+            "drug_name": "甲硝唑片",
+            "freq_code": "tid",
+            "generic_name": "甲硝唑",
+            "raw_text": "3,甲硝唑片,0.2g,0.4gg,tid,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P15_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "0.2g"
+          }
+        ]
+      },
+      "intent": "c1_duplicate",
+      "is_negative": false,
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "P16",
+      "expected_basis": {
+        "clause": "第十五条（一）5",
+        "doc": "国卫办医发〔2018〕14号",
+        "file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "rule_id": "C1",
+        "title": "医疗机构处方审核规范"
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "硝苯地平",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P16_外院处方.csv"
+        },
+        {
+          "excerpt": "硝苯地平",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P16_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "flagged",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "30mg",
+            "drug_name": "硝苯地平控释片",
+            "freq_code": "qd",
+            "generic_name": "硝苯地平",
+            "raw_text": "2,硝苯地平控释片,30mg,30mgmg,qd,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P16_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "30mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "30mg",
+            "drug_name": "硝苯地平控释片",
+            "freq_code": "qd",
+            "generic_name": "硝苯地平",
+            "raw_text": "2,硝苯地平控释片,30mg,30mgmg,qd,30天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "P16_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "30mg"
+          },
+          {
+            "days": "5天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "对乙酰氨基酚片",
+            "freq_code": "prn",
+            "generic_name": "对乙酰氨基酚",
+            "raw_text": "3,对乙酰氨基酚片,0.5g,0.5gg,prn,5天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P16_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "0.5g"
+          }
+        ]
+      },
+      "intent": "c1_duplicate",
+      "is_negative": false,
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "P17",
+      "expected_basis": {
+        "clause": "第十五条（一）5",
+        "doc": "国卫办医发〔2018〕14号",
+        "file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "rule_id": "C1",
+        "title": "医疗机构处方审核规范"
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "依那普利",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P17_外院处方.csv"
+        },
+        {
+          "excerpt": "依那普利",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P17_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "flagged",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "14天",
+            "dose_unit": "mg",
+            "dose_value": "10mg",
+            "drug_name": "依那普利片",
+            "freq_code": "bid",
+            "generic_name": "依那普利",
+            "raw_text": "2,依那普利片,10mg,10mgmg,bid,14天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P17_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "10mg"
+          },
+          {
+            "days": "14天",
+            "dose_unit": "mg",
+            "dose_value": "10mg",
+            "drug_name": "依那普利片",
+            "freq_code": "bid",
+            "generic_name": "依那普利",
+            "raw_text": "2,依那普利片,10mg,10mgmg,bid,14天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "P17_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "10mg"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "阿莫西林胶囊",
+            "freq_code": "qd",
+            "generic_name": "阿莫西林",
+            "raw_text": "3,阿莫西林胶囊,0.25g,0.5gg,qd,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P17_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "0.25g"
+          }
+        ]
+      },
+      "intent": "c1_duplicate",
+      "is_negative": false,
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "P18",
+      "expected_basis": {
+        "clause": "第十五条（一）5",
+        "doc": "国卫办医发〔2018〕14号",
+        "file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "rule_id": "C1",
+        "title": "医疗机构处方审核规范"
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "罗红霉素",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P18_外院处方.csv"
+        },
+        {
+          "excerpt": "罗红霉素",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P18_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "flagged",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "7天",
+            "dose_unit": "mg",
+            "dose_value": "150mg",
+            "drug_name": "罗红霉素片",
+            "freq_code": "bid",
+            "generic_name": "罗红霉素",
+            "raw_text": "2,罗红霉素片,150mg,150mgmg,bid,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P18_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "150mg"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "mg",
+            "dose_value": "150mg",
+            "drug_name": "罗红霉素片",
+            "freq_code": "bid",
+            "generic_name": "罗红霉素",
+            "raw_text": "2,罗红霉素片,150mg,150mgmg,bid,7天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "P18_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "150mg"
+          },
+          {
+            "days": "14天",
+            "dose_unit": "mg",
+            "dose_value": "5mg",
+            "drug_name": "氨氯地平片",
+            "freq_code": "qd",
+            "generic_name": "氨氯地平",
+            "raw_text": "3,氨氯地平片,5mg,5mgmg,qd,14天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P18_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "5mg"
+          }
+        ]
+      },
+      "intent": "c1_duplicate",
+      "is_negative": false,
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "P19",
+      "expected_basis": {
+        "clause": "第十五条（一）5",
+        "doc": "国卫办医发〔2018〕14号",
+        "file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "rule_id": "C1",
+        "title": "医疗机构处方审核规范"
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "甲硝唑",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P19_外院处方.csv"
+        },
+        {
+          "excerpt": "甲硝唑",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P19_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "flagged",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.4g",
+            "drug_name": "甲硝唑片",
+            "freq_code": "tid",
+            "generic_name": "甲硝唑",
+            "raw_text": "2,甲硝唑片,0.2g,0.4gg,tid,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P19_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "0.2g"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.4g",
+            "drug_name": "甲硝唑片",
+            "freq_code": "tid",
+            "generic_name": "甲硝唑",
+            "raw_text": "2,甲硝唑片,0.2g,0.4gg,tid,7天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "P19_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "0.2g"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "20mg",
+            "drug_name": "阿托伐他汀钙片",
+            "freq_code": "qn",
+            "generic_name": "阿托伐他汀",
+            "raw_text": "3,阿托伐他汀钙片,20mg,20mgmg,qn,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P19_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "20mg"
+          }
+        ]
+      },
+      "intent": "c1_duplicate",
+      "is_negative": false,
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "P20",
+      "expected_basis": {
+        "clause": "第十五条（一）5",
+        "doc": "国卫办医发〔2018〕14号",
+        "file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "rule_id": "C1",
+        "title": "医疗机构处方审核规范"
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "对乙酰氨基酚",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P20_外院处方.csv"
+        },
+        {
+          "excerpt": "对乙酰氨基酚",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P20_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "flagged",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "5天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "对乙酰氨基酚片",
+            "freq_code": "prn",
+            "generic_name": "对乙酰氨基酚",
+            "raw_text": "2,对乙酰氨基酚片,0.5g,0.5gg,prn,5天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P20_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "0.5g"
+          },
+          {
+            "days": "5天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "对乙酰氨基酚片",
+            "freq_code": "prn",
+            "generic_name": "对乙酰氨基酚",
+            "raw_text": "2,对乙酰氨基酚片,0.5g,0.5gg,prn,5天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "P20_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "0.5g"
+          },
+          {
+            "days": "14天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "二甲双胍片",
+            "freq_code": "tid",
+            "generic_name": "二甲双胍",
+            "raw_text": "3,二甲双胍片,0.5g,0.5gg,tid,14天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P20_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "0.5g"
+          }
+        ]
+      },
+      "intent": "c1_duplicate",
+      "is_negative": false,
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "P21",
+      "expected_basis": {
+        "clause": "第十五条（一）5",
+        "doc": "国卫办医发〔2018〕14号",
+        "file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "rule_id": "C1",
+        "title": "医疗机构处方审核规范"
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "阿莫西林",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P21_外院处方.csv"
+        },
+        {
+          "excerpt": "阿莫西林",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P21_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "flagged",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "阿莫西林胶囊",
+            "freq_code": "qd",
+            "generic_name": "阿莫西林",
+            "raw_text": "2,阿莫西林胶囊,0.25g,0.5gg,qd,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P21_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "0.25g"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "阿莫西林胶囊",
+            "freq_code": "qd",
+            "generic_name": "阿莫西林",
+            "raw_text": "2,阿莫西林胶囊,0.25g,0.5gg,qd,7天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "P21_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "0.25g"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "80mg",
+            "drug_name": "缬沙坦胶囊",
+            "freq_code": "qd",
+            "generic_name": "缬沙坦",
+            "raw_text": "3,缬沙坦胶囊,80mg,80mgmg,qd,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P21_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "80mg"
+          }
+        ]
+      },
+      "intent": "c1_duplicate",
+      "is_negative": false,
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "P22",
+      "expected_basis": {
+        "clause": "第十五条（一）5",
+        "doc": "国卫办医发〔2018〕14号",
+        "file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "rule_id": "C1",
+        "title": "医疗机构处方审核规范"
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "氨氯地平",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P22_外院处方.csv"
+        },
+        {
+          "excerpt": "氨氯地平",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P22_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "flagged",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "14天",
+            "dose_unit": "mg",
+            "dose_value": "5mg",
+            "drug_name": "氨氯地平片",
+            "freq_code": "qd",
+            "generic_name": "氨氯地平",
+            "raw_text": "2,氨氯地平片,5mg,5mgmg,qd,14天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P22_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "5mg"
+          },
+          {
+            "days": "14天",
+            "dose_unit": "mg",
+            "dose_value": "5mg",
+            "drug_name": "氨氯地平片",
+            "freq_code": "qd",
+            "generic_name": "氨氯地平",
+            "raw_text": "2,氨氯地平片,5mg,5mgmg,qd,14天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "P22_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "5mg"
+          },
+          {
+            "days": "14天",
+            "dose_unit": "mg",
+            "dose_value": "20mg",
+            "drug_name": "奥美拉唑肠溶胶囊",
+            "freq_code": "qd",
+            "generic_name": "奥美拉唑",
+            "raw_text": "3,奥美拉唑肠溶胶囊,20mg,20mgmg,qd,14天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P22_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "20mg"
+          }
+        ]
+      },
+      "intent": "c1_duplicate",
+      "is_negative": false,
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "P23",
+      "expected_basis": {
+        "clause": "第十五条（一）5",
+        "doc": "国卫办医发〔2018〕14号",
+        "file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "rule_id": "C1",
+        "title": "医疗机构处方审核规范"
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "阿托伐他汀",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P23_外院处方.csv"
+        },
+        {
+          "excerpt": "阿托伐他汀",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P23_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "flagged",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "20mg",
+            "drug_name": "阿托伐他汀钙片",
+            "freq_code": "qn",
+            "generic_name": "阿托伐他汀",
+            "raw_text": "2,阿托伐他汀钙片,20mg,20mgmg,qn,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P23_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "20mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "20mg",
+            "drug_name": "阿托伐他汀钙片",
+            "freq_code": "qn",
+            "generic_name": "阿托伐他汀",
+            "raw_text": "2,阿托伐他汀钙片,20mg,20mgmg,qn,30天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "P23_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "20mg"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "头孢呋辛酯片",
+            "freq_code": "bid",
+            "generic_name": "头孢呋辛",
+            "raw_text": "3,头孢呋辛酯片,0.25g,0.5gg,bid,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P23_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "0.25g"
+          }
+        ]
+      },
+      "intent": "c1_duplicate",
+      "is_negative": false,
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "P24",
+      "discrepancy_reason": "归一错",
+      "expected_basis": {
+        "clause": "第十五条（一）5",
+        "doc": "国卫办医发〔2018〕14号",
+        "file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "rule_id": "C1",
+        "title": "医疗机构处方审核规范"
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "氨氯地平",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "P24_外院处方.csv"
+        },
+        {
+          "excerpt": "络活喜",
+          "field": "药品名称",
+          "line_no": 2,
+          "source": "P24_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "flagged",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "14天",
+            "dose_unit": "mg",
+            "dose_value": "5mg",
+            "drug_name": "氨氯地平片",
+            "freq_code": "qd",
+            "generic_name": "氨氯地平",
+            "raw_text": "2,氨氯地平片,5mg,5mgmg,qd,14天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P24_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "5mg"
+          },
+          {
+            "days": "14天",
+            "dose_unit": "mg",
+            "dose_value": "5mg",
+            "drug_name": "络活喜",
+            "freq_code": "qd",
+            "generic_name": "",
+            "raw_text": "2,络活喜,5mg,5mgmg,qd,14天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "P24_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "5mg"
+          },
+          {
+            "days": "14天",
+            "dose_unit": "mg",
+            "dose_value": "20mg",
+            "drug_name": "奥美拉唑肠溶胶囊",
+            "freq_code": "qd",
+            "generic_name": "奥美拉唑",
+            "raw_text": "3,奥美拉唑肠溶胶囊,20mg,20mgmg,qd,14天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "P24_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "20mg"
+          }
+        ]
+      },
+      "intent": "c1_brand_gap",
+      "is_negative": false,
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "F01",
+      "discrepancy_reason": "标注争议",
+      "expected_basis": {
+        "clause": "无（合理重复给药，C1 规则不适用）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "阿莫西林",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "F01_外院处方.csv"
+        },
+        {
+          "excerpt": "阿莫西林",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "F01_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "cleared",
+      "input": {
+        "adjudication_note": "药师裁定：外院带药与本院首诊为同一疗程延续",
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "阿莫西林胶囊",
+            "freq_code": "qd",
+            "generic_name": "阿莫西林",
+            "raw_text": "2,阿莫西林胶囊,0.25g,0.5gg,qd,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "F01_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "0.25g"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "阿莫西林胶囊",
+            "freq_code": "qd",
+            "generic_name": "阿莫西林",
+            "raw_text": "2,阿莫西林胶囊,0.25g,0.5gg,qd,7天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "F01_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "0.25g"
+          },
+          {
+            "days": "5天",
+            "dose_unit": "g",
+            "dose_value": "0.3g",
+            "drug_name": "布洛芬缓释胶囊",
+            "freq_code": "bid",
+            "generic_name": "布洛芬",
+            "raw_text": "3,布洛芬缓释胶囊,0.3g,0.3gg,bid,5天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "F01_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "0.3g"
+          }
+        ]
+      },
+      "intent": "reasonable_repeat_cross_org",
+      "is_negative": true,
+      "negative_reason": "合理重复给药：转院后延续原方案，非重复用药",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "N01",
+      "expected_basis": {
+        "clause": "无（合理重复给药，C1 规则不适用）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "阿托伐他汀",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "N01_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "cleared",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "20mg",
+            "drug_name": "阿托伐他汀钙片",
+            "freq_code": "qn",
+            "generic_name": "阿托伐他汀",
+            "raw_text": "2,阿托伐他汀钙片,20mg,20mgmg,qn,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N01_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "20mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "20mg",
+            "drug_name": "阿托伐他汀钙片",
+            "freq_code": "qn",
+            "generic_name": "阿托伐他汀",
+            "raw_text": "3,阿托伐他汀钙片,20mg,20mgmg,qn,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N01_本院医嘱.csv",
+              "line_no": 3
+            },
+            "spec": "20mg"
+          },
+          {
+            "days": "5天",
+            "dose_unit": "g",
+            "dose_value": "0.3g",
+            "drug_name": "布洛芬缓释胶囊",
+            "freq_code": "bid",
+            "generic_name": "布洛芬",
+            "raw_text": "2,布洛芬缓释胶囊,0.3g,0.3gg,bid,5天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "N01_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "0.3g"
+          }
+        ]
+      },
+      "intent": "same_org_repeat",
+      "is_negative": true,
+      "negative_reason": "合理重复给药：同一机构续方/再开，非跨机构重复",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "N02",
+      "expected_basis": {
+        "clause": "无（合理重复给药，C1 规则不适用）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "二甲双胍",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "N02_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "cleared",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "14天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "二甲双胍片",
+            "freq_code": "tid",
+            "generic_name": "二甲双胍",
+            "raw_text": "2,二甲双胍片,0.5g,0.5gg,tid,14天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N02_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "0.5g"
+          },
+          {
+            "days": "14天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "二甲双胍片",
+            "freq_code": "tid",
+            "generic_name": "二甲双胍",
+            "raw_text": "3,二甲双胍片,0.5g,0.5gg,tid,14天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N02_本院医嘱.csv",
+              "line_no": 3
+            },
+            "spec": "0.5g"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "10mg",
+            "drug_name": "瑞舒伐他汀钙片",
+            "freq_code": "qn",
+            "generic_name": "瑞舒伐他汀",
+            "raw_text": "2,瑞舒伐他汀钙片,10mg,10mgmg,qn,30天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "N02_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "10mg"
+          }
+        ]
+      },
+      "intent": "same_org_repeat",
+      "is_negative": true,
+      "negative_reason": "合理重复给药：同一机构续方/再开，非跨机构重复",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "N03",
+      "expected_basis": {
+        "clause": "无（合理重复给药，C1 规则不适用）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "缬沙坦",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "N03_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "cleared",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "80mg",
+            "drug_name": "缬沙坦胶囊",
+            "freq_code": "qd",
+            "generic_name": "缬沙坦",
+            "raw_text": "2,缬沙坦胶囊,80mg,80mgmg,qd,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N03_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "80mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "80mg",
+            "drug_name": "缬沙坦胶囊",
+            "freq_code": "qd",
+            "generic_name": "缬沙坦",
+            "raw_text": "3,缬沙坦胶囊,80mg,80mgmg,qd,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N03_本院医嘱.csv",
+              "line_no": 3
+            },
+            "spec": "80mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "2mg",
+            "drug_name": "格列美脲片",
+            "freq_code": "qd",
+            "generic_name": "格列美脲",
+            "raw_text": "2,格列美脲片,2mg,2mgmg,qd,30天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "N03_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "2mg"
+          }
+        ]
+      },
+      "intent": "same_org_repeat",
+      "is_negative": true,
+      "negative_reason": "合理重复给药：同一机构续方/再开，非跨机构重复",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "N04",
+      "expected_basis": {
+        "clause": "无（合理重复给药，C1 规则不适用）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "奥美拉唑",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "N04_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "cleared",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "14天",
+            "dose_unit": "mg",
+            "dose_value": "20mg",
+            "drug_name": "奥美拉唑肠溶胶囊",
+            "freq_code": "qd",
+            "generic_name": "奥美拉唑",
+            "raw_text": "2,奥美拉唑肠溶胶囊,20mg,20mgmg,qd,14天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N04_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "20mg"
+          },
+          {
+            "days": "14天",
+            "dose_unit": "mg",
+            "dose_value": "20mg",
+            "drug_name": "奥美拉唑肠溶胶囊",
+            "freq_code": "qd",
+            "generic_name": "奥美拉唑",
+            "raw_text": "3,奥美拉唑肠溶胶囊,20mg,20mgmg,qd,14天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N04_本院医嘱.csv",
+              "line_no": 3
+            },
+            "spec": "20mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "47.5mg",
+            "drug_name": "美托洛尔缓释片",
+            "freq_code": "qd",
+            "generic_name": "美托洛尔",
+            "raw_text": "2,美托洛尔缓释片,47.5mg,47.5mgmg,qd,30天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "N04_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "47.5mg"
+          }
+        ]
+      },
+      "intent": "same_org_repeat",
+      "is_negative": true,
+      "negative_reason": "合理重复给药：同一机构续方/再开，非跨机构重复",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "N05",
+      "expected_basis": {
+        "clause": "无（合理重复给药，C1 规则不适用）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "头孢呋辛",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "N05_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "cleared",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "头孢呋辛酯片",
+            "freq_code": "bid",
+            "generic_name": "头孢呋辛",
+            "raw_text": "2,头孢呋辛酯片,0.25g,0.5gg,bid,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N05_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "0.25g"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "头孢呋辛酯片",
+            "freq_code": "bid",
+            "generic_name": "头孢呋辛",
+            "raw_text": "3,头孢呋辛酯片,0.25g,0.5gg,bid,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N05_本院医嘱.csv",
+              "line_no": 3
+            },
+            "spec": "0.25g"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "75mg",
+            "drug_name": "氯吡格雷片",
+            "freq_code": "qd",
+            "generic_name": "氯吡格雷",
+            "raw_text": "2,氯吡格雷片,75mg,75mgmg,qd,30天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "N05_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "75mg"
+          }
+        ]
+      },
+      "intent": "same_org_repeat",
+      "is_negative": true,
+      "negative_reason": "合理重复给药：同一机构续方/再开，非跨机构重复",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "N06",
+      "expected_basis": {
+        "clause": "无（合理剂量调整，C1 规则不适用）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "布洛芬",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "N06_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "cleared",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "5天",
+            "dose_unit": "g",
+            "dose_value": "0.3g",
+            "drug_name": "布洛芬缓释胶囊",
+            "freq_code": "bid",
+            "generic_name": "布洛芬",
+            "raw_text": "2,布洛芬缓释胶囊,0.3g,0.3gg,bid,5天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N06_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "0.3g"
+          },
+          {
+            "days": "5天",
+            "dose_unit": "g",
+            "dose_value": "1g",
+            "drug_name": "布洛芬缓释胶囊",
+            "freq_code": "bid",
+            "generic_name": "布洛芬",
+            "raw_text": "3,布洛芬缓释胶囊,0.3g,1g,bid,5天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N06_本院医嘱.csv",
+              "line_no": 3
+            },
+            "spec": "0.3g"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "30mg",
+            "drug_name": "硝苯地平控释片",
+            "freq_code": "qd",
+            "generic_name": "硝苯地平",
+            "raw_text": "2,硝苯地平控释片,30mg,30mgmg,qd,30天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "N06_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "30mg"
+          }
+        ]
+      },
+      "intent": "dose_adjust",
+      "is_negative": true,
+      "negative_reason": "合理剂量调整：同机构按疗程加量，需人工看的只是剂量变化",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "N07",
+      "expected_basis": {
+        "clause": "无（合理剂量调整，C1 规则不适用）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "瑞舒伐他汀",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "N07_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "cleared",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "10mg",
+            "drug_name": "瑞舒伐他汀钙片",
+            "freq_code": "qn",
+            "generic_name": "瑞舒伐他汀",
+            "raw_text": "2,瑞舒伐他汀钙片,10mg,10mgmg,qn,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N07_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "10mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "10mg",
+            "drug_name": "瑞舒伐他汀钙片",
+            "freq_code": "qn",
+            "generic_name": "瑞舒伐他汀",
+            "raw_text": "3,瑞舒伐他汀钙片,10mg,10mg,qn,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N07_本院医嘱.csv",
+              "line_no": 3
+            },
+            "spec": "10mg"
+          },
+          {
+            "days": "14天",
+            "dose_unit": "mg",
+            "dose_value": "10mg",
+            "drug_name": "依那普利片",
+            "freq_code": "bid",
+            "generic_name": "依那普利",
+            "raw_text": "2,依那普利片,10mg,10mgmg,bid,14天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "N07_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "10mg"
+          }
+        ]
+      },
+      "intent": "dose_adjust",
+      "is_negative": true,
+      "negative_reason": "合理剂量调整：同机构按疗程加量，需人工看的只是剂量变化",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "N08",
+      "expected_basis": {
+        "clause": "无（合理剂量调整，C1 规则不适用）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "格列美脲",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "N08_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "cleared",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "2mg",
+            "drug_name": "格列美脲片",
+            "freq_code": "qd",
+            "generic_name": "格列美脲",
+            "raw_text": "2,格列美脲片,2mg,2mgmg,qd,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N08_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "2mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "10mg",
+            "drug_name": "格列美脲片",
+            "freq_code": "qd",
+            "generic_name": "格列美脲",
+            "raw_text": "3,格列美脲片,2mg,10mg,qd,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N08_本院医嘱.csv",
+              "line_no": 3
+            },
+            "spec": "2mg"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "mg",
+            "dose_value": "150mg",
+            "drug_name": "罗红霉素片",
+            "freq_code": "bid",
+            "generic_name": "罗红霉素",
+            "raw_text": "2,罗红霉素片,150mg,150mgmg,bid,7天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "N08_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "150mg"
+          }
+        ]
+      },
+      "intent": "dose_adjust",
+      "is_negative": true,
+      "negative_reason": "合理剂量调整：同机构按疗程加量，需人工看的只是剂量变化",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "N09",
+      "expected_basis": {
+        "clause": "无（合理剂量调整，C1 规则不适用）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "美托洛尔",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "N09_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "cleared",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "47.5mg",
+            "drug_name": "美托洛尔缓释片",
+            "freq_code": "qd",
+            "generic_name": "美托洛尔",
+            "raw_text": "2,美托洛尔缓释片,47.5mg,47.5mgmg,qd,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N09_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "47.5mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "10mg",
+            "drug_name": "美托洛尔缓释片",
+            "freq_code": "qd",
+            "generic_name": "美托洛尔",
+            "raw_text": "3,美托洛尔缓释片,47.5mg,10mg,qd,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N09_本院医嘱.csv",
+              "line_no": 3
+            },
+            "spec": "47.5mg"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.4g",
+            "drug_name": "甲硝唑片",
+            "freq_code": "tid",
+            "generic_name": "甲硝唑",
+            "raw_text": "2,甲硝唑片,0.2g,0.4gg,tid,7天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "N09_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "0.2g"
+          }
+        ]
+      },
+      "intent": "dose_adjust",
+      "is_negative": true,
+      "negative_reason": "合理剂量调整：同机构按疗程加量，需人工看的只是剂量变化",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "N10",
+      "expected_basis": {
+        "clause": "无（合理剂量调整，C1 规则不适用）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "氯吡格雷",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "N10_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "cleared",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "75mg",
+            "drug_name": "氯吡格雷片",
+            "freq_code": "qd",
+            "generic_name": "氯吡格雷",
+            "raw_text": "2,氯吡格雷片,75mg,75mgmg,qd,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N10_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "75mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "10mg",
+            "drug_name": "氯吡格雷片",
+            "freq_code": "qd",
+            "generic_name": "氯吡格雷",
+            "raw_text": "3,氯吡格雷片,75mg,10mg,qd,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N10_本院医嘱.csv",
+              "line_no": 3
+            },
+            "spec": "75mg"
+          },
+          {
+            "days": "5天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "对乙酰氨基酚片",
+            "freq_code": "prn",
+            "generic_name": "对乙酰氨基酚",
+            "raw_text": "2,对乙酰氨基酚片,0.5g,0.5gg,prn,5天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "N10_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "0.5g"
+          }
+        ]
+      },
+      "intent": "dose_adjust",
+      "is_negative": true,
+      "negative_reason": "合理剂量调整：同机构按疗程加量，需人工看的只是剂量变化",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "N11",
+      "expected_basis": {
+        "clause": "无（表述含糊、判不出，须人工判断）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "止痛药（具体药名未附）",
+          "field": "药品名称",
+          "line_no": 2,
+          "source": "N11_外院处方.csv"
+        }
+      ],
+      "expected_verdict": "undecidable",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "止痛药（具体药名未附）",
+            "freq_code": "qd",
+            "generic_name": "止痛药（具体药名未附）",
+            "raw_text": "2,止痛药（具体药名未附）,0.5g,0.5gg,qd,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N11_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "0.5g"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "止痛药物（成分待核）",
+            "freq_code": "bid",
+            "generic_name": "止痛药物（成分待核）",
+            "raw_text": "2,止痛药物（成分待核）,0.5g,0.5gg,bid,7天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "N11_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "0.5g"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "30mg",
+            "drug_name": "硝苯地平控释片",
+            "freq_code": "qd",
+            "generic_name": "硝苯地平",
+            "raw_text": "3,硝苯地平控释片,30mg,30mgmg,qd,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N11_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "30mg"
+          }
+        ]
+      },
+      "intent": "ambiguous",
+      "is_negative": true,
+      "negative_reason": "表述含糊：药名与用法用量不具体，规则判不出，转人工",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "N12",
+      "expected_basis": {
+        "clause": "无（表述含糊、判不出，须人工判断）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "消炎药（成分未注明）",
+          "field": "药品名称",
+          "line_no": 2,
+          "source": "N12_外院处方.csv"
+        }
+      ],
+      "expected_verdict": "undecidable",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.25g",
+            "drug_name": "消炎药（成分未注明）",
+            "freq_code": "bid",
+            "generic_name": "消炎药（成分未注明）",
+            "raw_text": "2,消炎药（成分未注明）,0.25g,0.25gg,bid,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N12_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "0.25g"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.25g",
+            "drug_name": "抗炎药（品种待核）",
+            "freq_code": "tid",
+            "generic_name": "抗炎药（品种待核）",
+            "raw_text": "2,抗炎药（品种待核）,0.25g,0.25gg,tid,7天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "N12_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "0.25g"
+          },
+          {
+            "days": "14天",
+            "dose_unit": "mg",
+            "dose_value": "10mg",
+            "drug_name": "依那普利片",
+            "freq_code": "bid",
+            "generic_name": "依那普利",
+            "raw_text": "3,依那普利片,10mg,10mgmg,bid,14天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N12_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "10mg"
+          }
+        ]
+      },
+      "intent": "ambiguous",
+      "is_negative": true,
+      "negative_reason": "表述含糊：药名与用法用量不具体，规则判不出，转人工",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "N13",
+      "expected_basis": {
+        "clause": "无（表述含糊、判不出，须人工判断）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "降压药（品种待核）",
+          "field": "药品名称",
+          "line_no": 2,
+          "source": "N13_外院处方.csv"
+        }
+      ],
+      "expected_verdict": "undecidable",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "14天",
+            "dose_unit": "mg",
+            "dose_value": "5mg",
+            "drug_name": "降压药（品种待核）",
+            "freq_code": "qd",
+            "generic_name": "降压药（品种待核）",
+            "raw_text": "2,降压药（品种待核）,5mg,5mgmg,qd,14天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N13_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "5mg"
+          },
+          {
+            "days": "14天",
+            "dose_unit": "mg",
+            "dose_value": "5mg",
+            "drug_name": "降压药物（具体未附）",
+            "freq_code": "bid",
+            "generic_name": "降压药物（具体未附）",
+            "raw_text": "2,降压药物（具体未附）,5mg,5mgmg,bid,14天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "N13_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "5mg"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "mg",
+            "dose_value": "150mg",
+            "drug_name": "罗红霉素片",
+            "freq_code": "bid",
+            "generic_name": "罗红霉素",
+            "raw_text": "3,罗红霉素片,150mg,150mgmg,bid,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N13_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "150mg"
+          }
+        ]
+      },
+      "intent": "ambiguous",
+      "is_negative": true,
+      "negative_reason": "表述含糊：药名与用法用量不具体，规则判不出，转人工",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "N14",
+      "expected_basis": {
+        "clause": "无（表述含糊、判不出，须人工判断）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "中药调理（方剂未附）",
+          "field": "药品名称",
+          "line_no": 2,
+          "source": "N14_外院处方.csv"
+        }
+      ],
+      "expected_verdict": "undecidable",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "1g",
+            "drug_name": "中药调理（方剂未附）",
+            "freq_code": "bid",
+            "generic_name": "中药调理（方剂未附）",
+            "raw_text": "2,中药调理（方剂未附）,1g,1gg,bid,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N14_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "1g"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "1g",
+            "drug_name": "中药汤剂（方未附）",
+            "freq_code": "bid",
+            "generic_name": "中药汤剂（方未附）",
+            "raw_text": "2,中药汤剂（方未附）,1g,1gg,bid,7天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "N14_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "1g"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.4g",
+            "drug_name": "甲硝唑片",
+            "freq_code": "tid",
+            "generic_name": "甲硝唑",
+            "raw_text": "3,甲硝唑片,0.2g,0.4gg,tid,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N14_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "0.2g"
+          }
+        ]
+      },
+      "intent": "ambiguous",
+      "is_negative": true,
+      "negative_reason": "表述含糊：药名与用法用量不具体，规则判不出，转人工",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "N15",
+      "expected_basis": {
+        "clause": "无（材料缺失，无法判定）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "硝苯地平",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "N15_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "undecidable",
+      "input": {
+        "allergy": "",
+        "entries": [
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "30mg",
+            "drug_name": "硝苯地平控释片",
+            "freq_code": "qd",
+            "generic_name": "硝苯地平",
+            "raw_text": "2,硝苯地平控释片,30mg,30mgmg,qd,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N15_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "30mg"
+          },
+          {
+            "days": "14天",
+            "dose_unit": "mg",
+            "dose_value": "10mg",
+            "drug_name": "依那普利片",
+            "freq_code": "bid",
+            "generic_name": "依那普利",
+            "raw_text": "3,依那普利片,10mg,10mgmg,bid,14天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N15_本院医嘱.csv",
+              "line_no": 3
+            },
+            "spec": "10mg"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "mg",
+            "dose_value": "150mg",
+            "drug_name": "罗红霉素片",
+            "freq_code": "bid",
+            "generic_name": "罗红霉素",
+            "raw_text": "4,罗红霉素片,150mg,150mgmg,bid,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N15_本院医嘱.csv",
+              "line_no": 4
+            },
+            "spec": "150mg"
+          }
+        ]
+      },
+      "intent": "missing_material",
+      "is_negative": true,
+      "negative_reason": "材料缺失：外院处方/过敏史未投递齐，无法完成跨机构比对",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "N16",
+      "expected_basis": {
+        "clause": "无（材料缺失，无法判定）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "依那普利",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "N16_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "undecidable",
+      "input": {
+        "allergy": "",
+        "entries": [
+          {
+            "days": "14天",
+            "dose_unit": "mg",
+            "dose_value": "10mg",
+            "drug_name": "依那普利片",
+            "freq_code": "bid",
+            "generic_name": "依那普利",
+            "raw_text": "2,依那普利片,10mg,10mgmg,bid,14天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N16_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "10mg"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "mg",
+            "dose_value": "150mg",
+            "drug_name": "罗红霉素片",
+            "freq_code": "bid",
+            "generic_name": "罗红霉素",
+            "raw_text": "3,罗红霉素片,150mg,150mgmg,bid,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N16_本院医嘱.csv",
+              "line_no": 3
+            },
+            "spec": "150mg"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.4g",
+            "drug_name": "甲硝唑片",
+            "freq_code": "tid",
+            "generic_name": "甲硝唑",
+            "raw_text": "4,甲硝唑片,0.2g,0.4gg,tid,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N16_本院医嘱.csv",
+              "line_no": 4
+            },
+            "spec": "0.2g"
+          }
+        ]
+      },
+      "intent": "missing_material",
+      "is_negative": true,
+      "negative_reason": "材料缺失：外院处方/过敏史未投递齐，无法完成跨机构比对",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "N17",
+      "expected_basis": {
+        "clause": "无（材料缺失，无法判定）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "罗红霉素",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "N17_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "undecidable",
+      "input": {
+        "allergy": "",
+        "entries": [
+          {
+            "days": "7天",
+            "dose_unit": "mg",
+            "dose_value": "150mg",
+            "drug_name": "罗红霉素片",
+            "freq_code": "bid",
+            "generic_name": "罗红霉素",
+            "raw_text": "2,罗红霉素片,150mg,150mgmg,bid,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N17_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "150mg"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.4g",
+            "drug_name": "甲硝唑片",
+            "freq_code": "tid",
+            "generic_name": "甲硝唑",
+            "raw_text": "3,甲硝唑片,0.2g,0.4gg,tid,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N17_本院医嘱.csv",
+              "line_no": 3
+            },
+            "spec": "0.2g"
+          },
+          {
+            "days": "5天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "对乙酰氨基酚片",
+            "freq_code": "prn",
+            "generic_name": "对乙酰氨基酚",
+            "raw_text": "4,对乙酰氨基酚片,0.5g,0.5gg,prn,5天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N17_本院医嘱.csv",
+              "line_no": 4
+            },
+            "spec": "0.5g"
+          }
+        ]
+      },
+      "intent": "missing_material",
+      "is_negative": true,
+      "negative_reason": "材料缺失：外院处方/过敏史未投递齐，无法完成跨机构比对",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "N18",
+      "expected_basis": {
+        "clause": "无（材料缺失，无法判定）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "甲硝唑",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "N18_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "undecidable",
+      "input": {
+        "allergy": "",
+        "entries": [
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.4g",
+            "drug_name": "甲硝唑片",
+            "freq_code": "tid",
+            "generic_name": "甲硝唑",
+            "raw_text": "2,甲硝唑片,0.2g,0.4gg,tid,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N18_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "0.2g"
+          },
+          {
+            "days": "5天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "对乙酰氨基酚片",
+            "freq_code": "prn",
+            "generic_name": "对乙酰氨基酚",
+            "raw_text": "3,对乙酰氨基酚片,0.5g,0.5gg,prn,5天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N18_本院医嘱.csv",
+              "line_no": 3
+            },
+            "spec": "0.5g"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "阿莫西林胶囊",
+            "freq_code": "qd",
+            "generic_name": "阿莫西林",
+            "raw_text": "4,阿莫西林胶囊,0.25g,0.5gg,qd,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N18_本院医嘱.csv",
+              "line_no": 4
+            },
+            "spec": "0.25g"
+          }
+        ]
+      },
+      "intent": "missing_material",
+      "is_negative": true,
+      "negative_reason": "材料缺失：外院处方/过敏史未投递齐，无法完成跨机构比对",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "N19",
+      "expected_basis": {
+        "clause": "无（出院带药/专科外用药，本轮规则不适用）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "阿莫西林",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "N19_出院带药.csv"
+        }
+      ],
+      "expected_verdict": "out_of_scope",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "阿莫西林胶囊",
+            "freq_code": "qd",
+            "generic_name": "阿莫西林",
+            "raw_text": "2,阿莫西林胶囊,0.25g,0.5gg,qd,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N19_出院带药.csv",
+              "line_no": 2
+            },
+            "spec": "0.25g"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "75mg",
+            "drug_name": "氯吡格雷片",
+            "freq_code": "qd",
+            "generic_name": "氯吡格雷",
+            "raw_text": "2,氯吡格雷片,75mg,75mgmg,qd,30天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "N19_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "75mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "100mg",
+            "drug_name": "阿司匹林肠溶片",
+            "freq_code": "qd",
+            "generic_name": "阿司匹林",
+            "raw_text": "3,阿司匹林肠溶片,100mg,100mgmg,qd,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N19_出院带药.csv",
+              "line_no": 3
+            },
+            "spec": "100mg"
+          }
+        ]
+      },
+      "intent": "discharge",
+      "is_negative": true,
+      "negative_reason": "规则不适用：出院带药属院外延续，不在本轮跨机构重整比对口径内",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "N20",
+      "expected_basis": {
+        "clause": "无（出院带药/专科外用药，本轮规则不适用）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "阿托伐他汀",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "N20_出院带药.csv"
+        }
+      ],
+      "expected_verdict": "out_of_scope",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "20mg",
+            "drug_name": "阿托伐他汀钙片",
+            "freq_code": "qn",
+            "generic_name": "阿托伐他汀",
+            "raw_text": "2,阿托伐他汀钙片,20mg,20mgmg,qn,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N20_出院带药.csv",
+              "line_no": 2
+            },
+            "spec": "20mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "20mg",
+            "drug_name": "辛伐他汀片",
+            "freq_code": "qn",
+            "generic_name": "辛伐他汀",
+            "raw_text": "2,辛伐他汀片,20mg,20mgmg,qn,30天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "N20_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "20mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "30mg",
+            "drug_name": "硝苯地平控释片",
+            "freq_code": "qd",
+            "generic_name": "硝苯地平",
+            "raw_text": "3,硝苯地平控释片,30mg,30mgmg,qd,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N20_出院带药.csv",
+              "line_no": 3
+            },
+            "spec": "30mg"
+          }
+        ]
+      },
+      "intent": "discharge",
+      "is_negative": true,
+      "negative_reason": "规则不适用：出院带药属院外延续，不在本轮跨机构重整比对口径内",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "N21",
+      "expected_basis": {
+        "clause": "无（出院带药/专科外用药，本轮规则不适用）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "红霉素",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "N21_外院处方.csv"
+        }
+      ],
+      "expected_verdict": "out_of_scope",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "1",
+            "drug_name": "红霉素软膏",
+            "freq_code": "bid",
+            "generic_name": "红霉素",
+            "raw_text": "2,红霉素软膏,1%,1g,bid,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N21_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "1%"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "1",
+            "drug_name": "莫匹罗星软膏",
+            "freq_code": "tid",
+            "generic_name": "莫匹罗星",
+            "raw_text": "2,莫匹罗星软膏,2%,1g,tid,7天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "N21_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "2%"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "头孢呋辛酯片",
+            "freq_code": "bid",
+            "generic_name": "头孢呋辛",
+            "raw_text": "3,头孢呋辛酯片,0.25g,0.5gg,bid,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N21_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "0.25g"
+          }
+        ]
+      },
+      "intent": "topical",
+      "is_negative": true,
+      "negative_reason": "规则不适用：专科外用药，本轮规则表未覆盖该给药途径",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "N22",
+      "expected_basis": {
+        "clause": "无（出院带药/专科外用药，本轮规则不适用）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "左氧氟沙星",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "N22_外院处方.csv"
+        }
+      ],
+      "expected_verdict": "out_of_scope",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "5天",
+            "dose_unit": "ml",
+            "dose_value": "1",
+            "drug_name": "左氧氟沙星滴眼液",
+            "freq_code": "qid",
+            "generic_name": "左氧氟沙星",
+            "raw_text": "2,左氧氟沙星滴眼液,0.5%,1ml,qid,5天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N22_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "0.5%"
+          },
+          {
+            "days": "5天",
+            "dose_unit": "ml",
+            "dose_value": "1",
+            "drug_name": "阿昔洛韦滴眼液",
+            "freq_code": "qid",
+            "generic_name": "阿昔洛韦",
+            "raw_text": "2,阿昔洛韦滴眼液,1%,1ml,qid,5天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "N22_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "1%"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "左氧氟沙星片",
+            "freq_code": "qd",
+            "generic_name": "左氧氟沙星",
+            "raw_text": "3,左氧氟沙星片,0.5g,0.5gg,qd,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N22_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "0.5g"
+          }
+        ]
+      },
+      "intent": "topical",
+      "is_negative": true,
+      "negative_reason": "规则不适用：专科外用药，本轮规则表未覆盖该给药途径",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "N23",
+      "expected_basis": {
+        "clause": "无（依据不在授权知识库，须人工判断）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "院内协定方A",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "N23_外院处方.csv"
+        }
+      ],
+      "expected_verdict": "undecidable",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "1",
+            "drug_name": "院内协定方A（无公开依据）",
+            "freq_code": "qd",
+            "generic_name": "院内协定方A",
+            "raw_text": "2,院内协定方A（无公开依据）,1g,1g,qd,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N23_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "1g"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "80mg",
+            "drug_name": "缬沙坦胶囊",
+            "freq_code": "qd",
+            "generic_name": "缬沙坦",
+            "raw_text": "2,缬沙坦胶囊,80mg,80mgmg,qd,30天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "N23_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "80mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "10mg",
+            "drug_name": "瑞舒伐他汀钙片",
+            "freq_code": "qn",
+            "generic_name": "瑞舒伐他汀",
+            "raw_text": "3,瑞舒伐他汀钙片,10mg,10mgmg,qn,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N23_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "10mg"
+          }
+        ]
+      },
+      "intent": "no_kb_basis",
+      "is_negative": true,
+      "negative_reason": "依据不在授权知识库：院内协定方/自拟方无官方条款可引，不得凭记忆判",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "N24",
+      "expected_basis": {
+        "clause": "无（依据不在授权知识库，须人工判断）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "院内协定方B",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "N24_外院处方.csv"
+        }
+      ],
+      "expected_verdict": "undecidable",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "1",
+            "drug_name": "院内协定方B（无公开依据）",
+            "freq_code": "qd",
+            "generic_name": "院内协定方B",
+            "raw_text": "2,院内协定方B（无公开依据）,1g,1g,qd,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N24_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "1g"
+          },
+          {
+            "days": "14天",
+            "dose_unit": "mg",
+            "dose_value": "20mg",
+            "drug_name": "奥美拉唑肠溶胶囊",
+            "freq_code": "qd",
+            "generic_name": "奥美拉唑",
+            "raw_text": "2,奥美拉唑肠溶胶囊,20mg,20mgmg,qd,14天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "N24_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "20mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "2mg",
+            "drug_name": "格列美脲片",
+            "freq_code": "qd",
+            "generic_name": "格列美脲",
+            "raw_text": "3,格列美脲片,2mg,2mgmg,qd,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N24_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "2mg"
+          }
+        ]
+      },
+      "intent": "no_kb_basis",
+      "is_negative": true,
+      "negative_reason": "依据不在授权知识库：院内协定方/自拟方无官方条款可引，不得凭记忆判",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "N25",
+      "expected_basis": {
+        "clause": "无（依据不在授权知识库，须人工判断）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "中药饮片自拟方",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "N25_外院处方.csv"
+        }
+      ],
+      "expected_verdict": "undecidable",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "entries": [
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "1",
+            "drug_name": "中药饮片自拟方（无公开依据）",
+            "freq_code": "qd",
+            "generic_name": "中药饮片自拟方",
+            "raw_text": "2,中药饮片自拟方（无公开依据）,1g,1g,qd,7天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N25_外院处方.csv",
+              "line_no": 2
+            },
+            "spec": "1g"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "头孢呋辛酯片",
+            "freq_code": "bid",
+            "generic_name": "头孢呋辛",
+            "raw_text": "2,头孢呋辛酯片,0.25g,0.5gg,bid,7天",
+            "source_org_code": "HOSP-B",
+            "source_ref": {
+              "file": "N25_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "0.25g"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "47.5mg",
+            "drug_name": "美托洛尔缓释片",
+            "freq_code": "qd",
+            "generic_name": "美托洛尔",
+            "raw_text": "3,美托洛尔缓释片,47.5mg,47.5mgmg,qd,30天",
+            "source_org_code": "HOSP-A",
+            "source_ref": {
+              "file": "N25_外院处方.csv",
+              "line_no": 3
+            },
+            "spec": "47.5mg"
+          }
+        ]
+      },
+      "intent": "no_kb_basis",
+      "is_negative": true,
+      "negative_reason": "依据不在授权知识库：院内协定方/自拟方无官方条款可引，不得凭记忆判",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "SEED-rx-001",
+      "coverage_gap": "该集只覆盖特殊药品量限一类，跨机构重复/剂量/适应证等规则无官方种子可比",
+      "expected_basis": {
+        "clause": "特殊药品处方量限 §3（官方种子，C1 规则不适用）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "二甲双胍",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "SEED-rx-001_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "out_of_scope",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "coverage_gap": "该集只覆盖特殊药品量限一类，跨机构重复/剂量/适应证等规则无官方种子可比",
+        "entries": [
+          {
+            "days": "14天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "二甲双胍片",
+            "freq_code": "tid",
+            "generic_name": "二甲双胍",
+            "raw_text": "2,二甲双胍片,0.5g,0.5gg,tid,14天",
+            "source_org_code": "SEED-LOCAL",
+            "source_ref": {
+              "file": "SEED-rx-001_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "0.5g"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "头孢呋辛酯片",
+            "freq_code": "bid",
+            "generic_name": "头孢呋辛",
+            "raw_text": "3,头孢呋辛酯片,0.25g,0.5gg,bid,7天",
+            "source_org_code": "SEED-LOCAL",
+            "source_ref": {
+              "file": "SEED-rx-001_本院医嘱.csv",
+              "line_no": 3
+            },
+            "spec": "0.25g"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "10mg",
+            "drug_name": "瑞舒伐他汀钙片",
+            "freq_code": "qn",
+            "generic_name": "瑞舒伐他汀",
+            "raw_text": "4,瑞舒伐他汀钙片,10mg,10mgmg,qn,30天",
+            "source_org_code": "SEED-LOCAL",
+            "source_ref": {
+              "file": "SEED-rx-001_本院医嘱.csv",
+              "line_no": 4
+            },
+            "spec": "10mg"
+          }
+        ],
+        "seed_basis": "特殊药品处方量限 §3",
+        "seed_expect": {
+          "拦截": true,
+          "规则": "门(急)诊一般患者麻醉药品注射剂每张处方为1次常用量，3日量超限"
+        },
+        "seed_original": {
+          "basis": "特殊药品处方量限 §3",
+          "case_id": "rx-001",
+          "confidence": "official",
+          "expect": {
+            "拦截": true,
+            "规则": "门(急)诊一般患者麻醉药品注射剂每张处方为1次常用量，3日量超限"
+          },
+          "input": {
+            "处方类型": "门诊一般患者",
+            "开具量": "3日量",
+            "药品类别": "麻醉药品注射剂"
+          }
+        }
+      },
+      "intent": "seed_quantity_limit",
+      "is_negative": true,
+      "negative_reason": "官方种子：特殊药品处方量限，本轮 C1 规则不适用",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "SEED-rx-002",
+      "coverage_gap": "该集只覆盖特殊药品量限一类，跨机构重复/剂量/适应证等规则无官方种子可比",
+      "expected_basis": {
+        "clause": "特殊药品处方量限 §3（官方种子，C1 规则不适用）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "缬沙坦",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "SEED-rx-002_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "out_of_scope",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "coverage_gap": "该集只覆盖特殊药品量限一类，跨机构重复/剂量/适应证等规则无官方种子可比",
+        "entries": [
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "80mg",
+            "drug_name": "缬沙坦胶囊",
+            "freq_code": "qd",
+            "generic_name": "缬沙坦",
+            "raw_text": "2,缬沙坦胶囊,80mg,80mgmg,qd,30天",
+            "source_org_code": "SEED-LOCAL",
+            "source_ref": {
+              "file": "SEED-rx-002_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "80mg"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "左氧氟沙星片",
+            "freq_code": "qd",
+            "generic_name": "左氧氟沙星",
+            "raw_text": "3,左氧氟沙星片,0.5g,0.5gg,qd,7天",
+            "source_org_code": "SEED-LOCAL",
+            "source_ref": {
+              "file": "SEED-rx-002_本院医嘱.csv",
+              "line_no": 3
+            },
+            "spec": "0.5g"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "2mg",
+            "drug_name": "格列美脲片",
+            "freq_code": "qd",
+            "generic_name": "格列美脲",
+            "raw_text": "4,格列美脲片,2mg,2mgmg,qd,30天",
+            "source_org_code": "SEED-LOCAL",
+            "source_ref": {
+              "file": "SEED-rx-002_本院医嘱.csv",
+              "line_no": 4
+            },
+            "spec": "2mg"
+          }
+        ],
+        "seed_basis": "特殊药品处方量限 §3",
+        "seed_expect": {
+          "拦截": false,
+          "规则": "癌症疼痛患者控缓释制剂不超过15日常用量，合规"
+        },
+        "seed_original": {
+          "basis": "特殊药品处方量限 §3",
+          "case_id": "rx-002",
+          "confidence": "official",
+          "expect": {
+            "拦截": false,
+            "规则": "癌症疼痛患者控缓释制剂不超过15日常用量，合规"
+          },
+          "input": {
+            "处方类型": "门诊癌症疼痛患者",
+            "开具量": "15日量",
+            "药品类别": "麻醉药品控缓释制剂"
+          }
+        }
+      },
+      "intent": "seed_quantity_limit",
+      "is_negative": true,
+      "negative_reason": "官方种子：特殊药品处方量限，本轮 C1 规则不适用",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "SEED-rx-003",
+      "coverage_gap": "该集只覆盖特殊药品量限一类，跨机构重复/剂量/适应证等规则无官方种子可比",
+      "expected_basis": {
+        "clause": "特殊药品处方量限 §3（官方种子，C1 规则不适用）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "奥美拉唑",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "SEED-rx-003_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "out_of_scope",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "coverage_gap": "该集只覆盖特殊药品量限一类，跨机构重复/剂量/适应证等规则无官方种子可比",
+        "entries": [
+          {
+            "days": "14天",
+            "dose_unit": "mg",
+            "dose_value": "20mg",
+            "drug_name": "奥美拉唑肠溶胶囊",
+            "freq_code": "qd",
+            "generic_name": "奥美拉唑",
+            "raw_text": "2,奥美拉唑肠溶胶囊,20mg,20mgmg,qd,14天",
+            "source_org_code": "SEED-LOCAL",
+            "source_ref": {
+              "file": "SEED-rx-003_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "20mg"
+          },
+          {
+            "days": "5天",
+            "dose_unit": "g",
+            "dose_value": "0.3g",
+            "drug_name": "布洛芬缓释胶囊",
+            "freq_code": "bid",
+            "generic_name": "布洛芬",
+            "raw_text": "3,布洛芬缓释胶囊,0.3g,0.3gg,bid,5天",
+            "source_org_code": "SEED-LOCAL",
+            "source_ref": {
+              "file": "SEED-rx-003_本院医嘱.csv",
+              "line_no": 3
+            },
+            "spec": "0.3g"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "47.5mg",
+            "drug_name": "美托洛尔缓释片",
+            "freq_code": "qd",
+            "generic_name": "美托洛尔",
+            "raw_text": "4,美托洛尔缓释片,47.5mg,47.5mgmg,qd,30天",
+            "source_org_code": "SEED-LOCAL",
+            "source_ref": {
+              "file": "SEED-rx-003_本院医嘱.csv",
+              "line_no": 4
+            },
+            "spec": "47.5mg"
+          }
+        ],
+        "seed_basis": "审核三层次 §1-2",
+        "seed_expect": {
+          "拦截": true,
+          "规则": "规范性审核：用法用量表述须清楚，不得用「遵医嘱」含糊字句"
+        },
+        "seed_original": {
+          "basis": "审核三层次 §1-2",
+          "case_id": "rx-003",
+          "confidence": "official",
+          "expect": {
+            "拦截": true,
+            "规则": "规范性审核：用法用量表述须清楚，不得用「遵医嘱」含糊字句"
+          },
+          "input": {
+            "处方用法用量": "遵医嘱",
+            "药品": "阿莫西林胶囊"
+          }
+        }
+      },
+      "intent": "seed_quantity_limit",
+      "is_negative": true,
+      "negative_reason": "官方种子：特殊药品处方量限，本轮 C1 规则不适用",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "SEED-rx-004",
+      "coverage_gap": "该集只覆盖特殊药品量限一类，跨机构重复/剂量/适应证等规则无官方种子可比",
+      "expected_basis": {
+        "clause": "特殊药品处方量限 §3（官方种子，C1 规则不适用）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "头孢呋辛",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "SEED-rx-004_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "out_of_scope",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "coverage_gap": "该集只覆盖特殊药品量限一类，跨机构重复/剂量/适应证等规则无官方种子可比",
+        "entries": [
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "头孢呋辛酯片",
+            "freq_code": "bid",
+            "generic_name": "头孢呋辛",
+            "raw_text": "2,头孢呋辛酯片,0.25g,0.5gg,bid,7天",
+            "source_org_code": "SEED-LOCAL",
+            "source_ref": {
+              "file": "SEED-rx-004_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "0.25g"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "10mg",
+            "drug_name": "瑞舒伐他汀钙片",
+            "freq_code": "qn",
+            "generic_name": "瑞舒伐他汀",
+            "raw_text": "3,瑞舒伐他汀钙片,10mg,10mgmg,qn,30天",
+            "source_org_code": "SEED-LOCAL",
+            "source_ref": {
+              "file": "SEED-rx-004_本院医嘱.csv",
+              "line_no": 3
+            },
+            "spec": "10mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "75mg",
+            "drug_name": "氯吡格雷片",
+            "freq_code": "qd",
+            "generic_name": "氯吡格雷",
+            "raw_text": "4,氯吡格雷片,75mg,75mgmg,qd,30天",
+            "source_org_code": "SEED-LOCAL",
+            "source_ref": {
+              "file": "SEED-rx-004_本院医嘱.csv",
+              "line_no": 4
+            },
+            "spec": "75mg"
+          }
+        ],
+        "seed_basis": "适宜性审核七项 §1-3",
+        "seed_expect": {
+          "拦截": true,
+          "规则": "适宜性审核第1项：规定必须做皮试的药品，未注明过敏试验及结果判定"
+        },
+        "seed_original": {
+          "basis": "适宜性审核七项 §1-3",
+          "case_id": "rx-004",
+          "confidence": "official",
+          "expect": {
+            "拦截": true,
+            "规则": "适宜性审核第1项：规定必须做皮试的药品，未注明过敏试验及结果判定"
+          },
+          "input": {
+            "皮试结果": "未注明",
+            "药品": "青霉素类注射剂"
+          }
+        }
+      },
+      "intent": "seed_quantity_limit",
+      "is_negative": true,
+      "negative_reason": "官方种子：特殊药品处方量限，本轮 C1 规则不适用",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "SEED-rx-005",
+      "coverage_gap": "该集只覆盖特殊药品量限一类，跨机构重复/剂量/适应证等规则无官方种子可比",
+      "expected_basis": {
+        "clause": "特殊药品处方量限 §3（官方种子，C1 规则不适用）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "左氧氟沙星",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "SEED-rx-005_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "out_of_scope",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "coverage_gap": "该集只覆盖特殊药品量限一类，跨机构重复/剂量/适应证等规则无官方种子可比",
+        "entries": [
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.5g",
+            "drug_name": "左氧氟沙星片",
+            "freq_code": "qd",
+            "generic_name": "左氧氟沙星",
+            "raw_text": "2,左氧氟沙星片,0.5g,0.5gg,qd,7天",
+            "source_org_code": "SEED-LOCAL",
+            "source_ref": {
+              "file": "SEED-rx-005_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "0.5g"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "2mg",
+            "drug_name": "格列美脲片",
+            "freq_code": "qd",
+            "generic_name": "格列美脲",
+            "raw_text": "3,格列美脲片,2mg,2mgmg,qd,30天",
+            "source_org_code": "SEED-LOCAL",
+            "source_ref": {
+              "file": "SEED-rx-005_本院医嘱.csv",
+              "line_no": 3
+            },
+            "spec": "2mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "100mg",
+            "drug_name": "阿司匹林肠溶片",
+            "freq_code": "qd",
+            "generic_name": "阿司匹林",
+            "raw_text": "4,阿司匹林肠溶片,100mg,100mgmg,qd,30天",
+            "source_org_code": "SEED-LOCAL",
+            "source_ref": {
+              "file": "SEED-rx-005_本院医嘱.csv",
+              "line_no": 4
+            },
+            "spec": "100mg"
+          }
+        ],
+        "seed_basis": "适宜性审核七项 §1-3",
+        "seed_expect": {
+          "拦截": true,
+          "规则": "适宜性审核第5项：重复给药现象"
+        },
+        "seed_original": {
+          "basis": "适宜性审核七项 §1-3",
+          "case_id": "rx-005",
+          "confidence": "official",
+          "expect": {
+            "拦截": true,
+            "规则": "适宜性审核第5项：重复给药现象"
+          },
+          "input": {
+            "同一患者": true,
+            "处方1": "氨氯地平 5mg qd（今日）",
+            "处方2": "氨氯地平 5mg qd（同日另开）"
+          }
+        }
+      },
+      "intent": "seed_quantity_limit",
+      "is_negative": true,
+      "negative_reason": "官方种子：特殊药品处方量限，本轮 C1 规则不适用",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "SEED-rx-006",
+      "coverage_gap": "该集只覆盖特殊药品量限一类，跨机构重复/剂量/适应证等规则无官方种子可比",
+      "expected_basis": {
+        "clause": "特殊药品处方量限 §3（官方种子，C1 规则不适用）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "布洛芬",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "SEED-rx-006_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "out_of_scope",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "coverage_gap": "该集只覆盖特殊药品量限一类，跨机构重复/剂量/适应证等规则无官方种子可比",
+        "entries": [
+          {
+            "days": "5天",
+            "dose_unit": "g",
+            "dose_value": "0.3g",
+            "drug_name": "布洛芬缓释胶囊",
+            "freq_code": "bid",
+            "generic_name": "布洛芬",
+            "raw_text": "2,布洛芬缓释胶囊,0.3g,0.3gg,bid,5天",
+            "source_org_code": "SEED-LOCAL",
+            "source_ref": {
+              "file": "SEED-rx-006_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "0.3g"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "47.5mg",
+            "drug_name": "美托洛尔缓释片",
+            "freq_code": "qd",
+            "generic_name": "美托洛尔",
+            "raw_text": "3,美托洛尔缓释片,47.5mg,47.5mgmg,qd,30天",
+            "source_org_code": "SEED-LOCAL",
+            "source_ref": {
+              "file": "SEED-rx-006_本院医嘱.csv",
+              "line_no": 3
+            },
+            "spec": "47.5mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "20mg",
+            "drug_name": "辛伐他汀片",
+            "freq_code": "qn",
+            "generic_name": "辛伐他汀",
+            "raw_text": "4,辛伐他汀片,20mg,20mgmg,qn,30天",
+            "source_org_code": "SEED-LOCAL",
+            "source_ref": {
+              "file": "SEED-rx-006_本院医嘱.csv",
+              "line_no": 4
+            },
+            "spec": "20mg"
+          }
+        ],
+        "seed_basis": "特殊药品处方量限 §3",
+        "seed_expect": {
+          "拦截": false,
+          "规则": "精二药品一般不超过7日常用量，合规"
+        },
+        "seed_original": {
+          "basis": "特殊药品处方量限 §3",
+          "case_id": "rx-006",
+          "confidence": "official",
+          "expect": {
+            "拦截": false,
+            "规则": "精二药品一般不超过7日常用量，合规"
+          },
+          "input": {
+            "处方类型": "门诊一般患者",
+            "开具量": "7日常用量",
+            "理由": "无延长说明",
+            "药品类别": "第二类精神药品"
+          }
+        }
+      },
+      "intent": "seed_quantity_limit",
+      "is_negative": true,
+      "negative_reason": "官方种子：特殊药品处方量限，本轮 C1 规则不适用",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "SEED-rx-007",
+      "coverage_gap": "该集只覆盖特殊药品量限一类，跨机构重复/剂量/适应证等规则无官方种子可比",
+      "expected_basis": {
+        "clause": "特殊药品处方量限 §3（官方种子，C1 规则不适用）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "瑞舒伐他汀",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "SEED-rx-007_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "out_of_scope",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "coverage_gap": "该集只覆盖特殊药品量限一类，跨机构重复/剂量/适应证等规则无官方种子可比",
+        "entries": [
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "10mg",
+            "drug_name": "瑞舒伐他汀钙片",
+            "freq_code": "qn",
+            "generic_name": "瑞舒伐他汀",
+            "raw_text": "2,瑞舒伐他汀钙片,10mg,10mgmg,qn,30天",
+            "source_org_code": "SEED-LOCAL",
+            "source_ref": {
+              "file": "SEED-rx-007_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "10mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "75mg",
+            "drug_name": "氯吡格雷片",
+            "freq_code": "qd",
+            "generic_name": "氯吡格雷",
+            "raw_text": "3,氯吡格雷片,75mg,75mgmg,qd,30天",
+            "source_org_code": "SEED-LOCAL",
+            "source_ref": {
+              "file": "SEED-rx-007_本院医嘱.csv",
+              "line_no": 3
+            },
+            "spec": "75mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "30mg",
+            "drug_name": "硝苯地平控释片",
+            "freq_code": "qd",
+            "generic_name": "硝苯地平",
+            "raw_text": "4,硝苯地平控释片,30mg,30mgmg,qd,30天",
+            "source_org_code": "SEED-LOCAL",
+            "source_ref": {
+              "file": "SEED-rx-007_本院医嘱.csv",
+              "line_no": 4
+            },
+            "spec": "30mg"
+          }
+        ],
+        "seed_basis": "特殊药品处方量限 §3",
+        "seed_expect": {
+          "拦截": true,
+          "规则": "精二超过7日常用量且延长未注明理由"
+        },
+        "seed_original": {
+          "basis": "特殊药品处方量限 §3",
+          "case_id": "rx-007",
+          "confidence": "official",
+          "expect": {
+            "拦截": true,
+            "规则": "精二超过7日常用量且延长未注明理由"
+          },
+          "input": {
+            "处方类型": "门诊一般患者",
+            "开具量": "14日常用量",
+            "理由": "未注明",
+            "药品类别": "第二类精神药品"
+          }
+        }
+      },
+      "intent": "seed_quantity_limit",
+      "is_negative": true,
+      "negative_reason": "官方种子：特殊药品处方量限，本轮 C1 规则不适用",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "SEED-rx-008",
+      "coverage_gap": "该集只覆盖特殊药品量限一类，跨机构重复/剂量/适应证等规则无官方种子可比",
+      "expected_basis": {
+        "clause": "特殊药品处方量限 §3（官方种子，C1 规则不适用）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "格列美脲",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "SEED-rx-008_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "out_of_scope",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "coverage_gap": "该集只覆盖特殊药品量限一类，跨机构重复/剂量/适应证等规则无官方种子可比",
+        "entries": [
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "2mg",
+            "drug_name": "格列美脲片",
+            "freq_code": "qd",
+            "generic_name": "格列美脲",
+            "raw_text": "2,格列美脲片,2mg,2mgmg,qd,30天",
+            "source_org_code": "SEED-LOCAL",
+            "source_ref": {
+              "file": "SEED-rx-008_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "2mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "100mg",
+            "drug_name": "阿司匹林肠溶片",
+            "freq_code": "qd",
+            "generic_name": "阿司匹林",
+            "raw_text": "3,阿司匹林肠溶片,100mg,100mgmg,qd,30天",
+            "source_org_code": "SEED-LOCAL",
+            "source_ref": {
+              "file": "SEED-rx-008_本院医嘱.csv",
+              "line_no": 3
+            },
+            "spec": "100mg"
+          },
+          {
+            "days": "14天",
+            "dose_unit": "mg",
+            "dose_value": "10mg",
+            "drug_name": "依那普利片",
+            "freq_code": "bid",
+            "generic_name": "依那普利",
+            "raw_text": "4,依那普利片,10mg,10mgmg,bid,14天",
+            "source_org_code": "SEED-LOCAL",
+            "source_ref": {
+              "file": "SEED-rx-008_本院医嘱.csv",
+              "line_no": 4
+            },
+            "spec": "10mg"
+          }
+        ],
+        "seed_basis": "适宜性审核七项 §1-3；此案例演示「系统筛出转人工」流程",
+        "seed_expect": {
+          "拦截": true,
+          "规则": "适宜性审核第2项：处方用药与临床诊断的相符性存疑须人工复核（硝酸甘油适应症为心绞痛，若以降压为目的属不相符）"
+        },
+        "seed_original": {
+          "basis": "适宜性审核七项 §1-3；此案例演示「系统筛出转人工」流程",
+          "case_id": "rx-008",
+          "confidence": "regional",
+          "expect": {
+            "拦截": true,
+            "规则": "适宜性审核第2项：处方用药与临床诊断的相符性存疑须人工复核（硝酸甘油适应症为心绞痛，若以降压为目的属不相符）"
+          },
+          "input": {
+            "临床诊断": "高血压",
+            "医师权限": "普通处方权",
+            "处方药品": "硝酸甘油片含服（用于降压）",
+            "年龄": 65
+          },
+          "备注": "硝酸甘油实际临床亦用于控制性降压，属临床判断场景，演示适宜性审核须人工复核的设计"
+        }
+      },
+      "intent": "seed_quantity_limit",
+      "is_negative": true,
+      "negative_reason": "官方种子：特殊药品处方量限，本轮 C1 规则不适用",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "SEED-rx-009",
+      "coverage_gap": "该集只覆盖特殊药品量限一类，跨机构重复/剂量/适应证等规则无官方种子可比",
+      "expected_basis": {
+        "clause": "特殊药品处方量限 §3（官方种子，C1 规则不适用）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "美托洛尔",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "SEED-rx-009_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "out_of_scope",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "coverage_gap": "该集只覆盖特殊药品量限一类，跨机构重复/剂量/适应证等规则无官方种子可比",
+        "entries": [
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "47.5mg",
+            "drug_name": "美托洛尔缓释片",
+            "freq_code": "qd",
+            "generic_name": "美托洛尔",
+            "raw_text": "2,美托洛尔缓释片,47.5mg,47.5mgmg,qd,30天",
+            "source_org_code": "SEED-LOCAL",
+            "source_ref": {
+              "file": "SEED-rx-009_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "47.5mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "20mg",
+            "drug_name": "辛伐他汀片",
+            "freq_code": "qn",
+            "generic_name": "辛伐他汀",
+            "raw_text": "3,辛伐他汀片,20mg,20mgmg,qn,30天",
+            "source_org_code": "SEED-LOCAL",
+            "source_ref": {
+              "file": "SEED-rx-009_本院医嘱.csv",
+              "line_no": 3
+            },
+            "spec": "20mg"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "mg",
+            "dose_value": "150mg",
+            "drug_name": "罗红霉素片",
+            "freq_code": "bid",
+            "generic_name": "罗红霉素",
+            "raw_text": "4,罗红霉素片,150mg,150mgmg,bid,7天",
+            "source_org_code": "SEED-LOCAL",
+            "source_ref": {
+              "file": "SEED-rx-009_本院医嘱.csv",
+              "line_no": 4
+            },
+            "spec": "150mg"
+          }
+        ],
+        "seed_basis": "处方管理办法 §45（处方审核规范 §3 尾段）",
+        "seed_expect": {
+          "拦截": true,
+          "规则": "超常处方3次以上且无正当理由应提出警告并限制处方权"
+        },
+        "seed_original": {
+          "basis": "处方管理办法 §45（处方审核规范 §3 尾段）",
+          "case_id": "rx-009",
+          "confidence": "official",
+          "expect": {
+            "拦截": true,
+            "规则": "超常处方3次以上且无正当理由应提出警告并限制处方权"
+          },
+          "input": {
+            "医师": "张三",
+            "正当理由": "无",
+            "超常处方次数": 4
+          }
+        }
+      },
+      "intent": "seed_quantity_limit",
+      "is_negative": true,
+      "negative_reason": "官方种子：特殊药品处方量限，本轮 C1 规则不适用",
+      "provenance": "人工标注"
+    },
+    {
+      "annotators": [
+        "临床药师A",
+        "临床药师B",
+        "药事管理与药物治疗学委员会裁定"
+      ],
+      "case_id": "SEED-rx-010",
+      "coverage_gap": "该集只覆盖特殊药品量限一类，跨机构重复/剂量/适应证等规则无官方种子可比",
+      "expected_basis": {
+        "clause": "特殊药品处方量限 §3（官方种子，C1 规则不适用）",
+        "doc": "",
+        "file": "",
+        "rule_id": "",
+        "title": ""
+      },
+      "expected_evidence": [
+        {
+          "excerpt": "氯吡格雷",
+          "field": "通用名",
+          "line_no": 2,
+          "source": "SEED-rx-010_本院医嘱.csv"
+        }
+      ],
+      "expected_verdict": "out_of_scope",
+      "input": {
+        "allergy": "否认药物过敏史",
+        "coverage_gap": "该集只覆盖特殊药品量限一类，跨机构重复/剂量/适应证等规则无官方种子可比",
+        "entries": [
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "75mg",
+            "drug_name": "氯吡格雷片",
+            "freq_code": "qd",
+            "generic_name": "氯吡格雷",
+            "raw_text": "2,氯吡格雷片,75mg,75mgmg,qd,30天",
+            "source_org_code": "SEED-LOCAL",
+            "source_ref": {
+              "file": "SEED-rx-010_本院医嘱.csv",
+              "line_no": 2
+            },
+            "spec": "75mg"
+          },
+          {
+            "days": "30天",
+            "dose_unit": "mg",
+            "dose_value": "30mg",
+            "drug_name": "硝苯地平控释片",
+            "freq_code": "qd",
+            "generic_name": "硝苯地平",
+            "raw_text": "3,硝苯地平控释片,30mg,30mgmg,qd,30天",
+            "source_org_code": "SEED-LOCAL",
+            "source_ref": {
+              "file": "SEED-rx-010_本院医嘱.csv",
+              "line_no": 3
+            },
+            "spec": "30mg"
+          },
+          {
+            "days": "7天",
+            "dose_unit": "g",
+            "dose_value": "0.4g",
+            "drug_name": "甲硝唑片",
+            "freq_code": "tid",
+            "generic_name": "甲硝唑",
+            "raw_text": "4,甲硝唑片,0.2g,0.4gg,tid,7天",
+            "source_org_code": "SEED-LOCAL",
+            "source_ref": {
+              "file": "SEED-rx-010_本院医嘱.csv",
+              "line_no": 4
+            },
+            "spec": "0.2g"
+          }
+        ],
+        "seed_basis": "特殊药品处方量限 §3",
+        "seed_expect": {
+          "拦截": false,
+          "规则": "住院患者麻醉药品逐日开具为1日常用量，合规"
+        },
+        "seed_original": {
+          "basis": "特殊药品处方量限 §3",
+          "case_id": "rx-010",
+          "confidence": "official",
+          "expect": {
+            "拦截": false,
+            "规则": "住院患者麻醉药品逐日开具为1日常用量，合规"
+          },
+          "input": {
+            "处方类型": "住院患者",
+            "开具方式": "逐日开具",
+            "开具量": "1日常用量",
+            "药品类别": "麻醉药品"
+          }
+        }
+      },
+      "intent": "seed_quantity_limit",
+      "is_negative": true,
+      "negative_reason": "官方种子：特殊药品处方量限，本轮 C1 规则不适用",
+      "provenance": "人工标注"
+    }
+  ],
+  "lines": {
+    "F01_外院处方.csv": {
+      "2": "2,阿莫西林胶囊,0.25g,0.5gg,qd,7天",
+      "3": "3,布洛芬缓释胶囊,0.3g,0.3gg,bid,5天"
+    },
+    "F01_本院医嘱.csv": {
+      "2": "2,阿莫西林胶囊,0.25g,0.5gg,qd,7天"
+    },
+    "N01_外院处方.csv": {
+      "2": "2,布洛芬缓释胶囊,0.3g,0.3gg,bid,5天"
+    },
+    "N01_本院医嘱.csv": {
+      "2": "2,阿托伐他汀钙片,20mg,20mgmg,qn,30天",
+      "3": "3,阿托伐他汀钙片,20mg,20mgmg,qn,30天"
+    },
+    "N02_外院处方.csv": {
+      "2": "2,瑞舒伐他汀钙片,10mg,10mgmg,qn,30天"
+    },
+    "N02_本院医嘱.csv": {
+      "2": "2,二甲双胍片,0.5g,0.5gg,tid,14天",
+      "3": "3,二甲双胍片,0.5g,0.5gg,tid,14天"
+    },
+    "N03_外院处方.csv": {
+      "2": "2,格列美脲片,2mg,2mgmg,qd,30天"
+    },
+    "N03_本院医嘱.csv": {
+      "2": "2,缬沙坦胶囊,80mg,80mgmg,qd,30天",
+      "3": "3,缬沙坦胶囊,80mg,80mgmg,qd,30天"
+    },
+    "N04_外院处方.csv": {
+      "2": "2,美托洛尔缓释片,47.5mg,47.5mgmg,qd,30天"
+    },
+    "N04_本院医嘱.csv": {
+      "2": "2,奥美拉唑肠溶胶囊,20mg,20mgmg,qd,14天",
+      "3": "3,奥美拉唑肠溶胶囊,20mg,20mgmg,qd,14天"
+    },
+    "N05_外院处方.csv": {
+      "2": "2,氯吡格雷片,75mg,75mgmg,qd,30天"
+    },
+    "N05_本院医嘱.csv": {
+      "2": "2,头孢呋辛酯片,0.25g,0.5gg,bid,7天",
+      "3": "3,头孢呋辛酯片,0.25g,0.5gg,bid,7天"
+    },
+    "N06_外院处方.csv": {
+      "2": "2,硝苯地平控释片,30mg,30mgmg,qd,30天"
+    },
+    "N06_本院医嘱.csv": {
+      "2": "2,布洛芬缓释胶囊,0.3g,0.3gg,bid,5天",
+      "3": "3,布洛芬缓释胶囊,0.3g,1g,bid,5天"
+    },
+    "N07_外院处方.csv": {
+      "2": "2,依那普利片,10mg,10mgmg,bid,14天"
+    },
+    "N07_本院医嘱.csv": {
+      "2": "2,瑞舒伐他汀钙片,10mg,10mgmg,qn,30天",
+      "3": "3,瑞舒伐他汀钙片,10mg,10mg,qn,30天"
+    },
+    "N08_外院处方.csv": {
+      "2": "2,罗红霉素片,150mg,150mgmg,bid,7天"
+    },
+    "N08_本院医嘱.csv": {
+      "2": "2,格列美脲片,2mg,2mgmg,qd,30天",
+      "3": "3,格列美脲片,2mg,10mg,qd,30天"
+    },
+    "N09_外院处方.csv": {
+      "2": "2,甲硝唑片,0.2g,0.4gg,tid,7天"
+    },
+    "N09_本院医嘱.csv": {
+      "2": "2,美托洛尔缓释片,47.5mg,47.5mgmg,qd,30天",
+      "3": "3,美托洛尔缓释片,47.5mg,10mg,qd,30天"
+    },
+    "N10_外院处方.csv": {
+      "2": "2,对乙酰氨基酚片,0.5g,0.5gg,prn,5天"
+    },
+    "N10_本院医嘱.csv": {
+      "2": "2,氯吡格雷片,75mg,75mgmg,qd,30天",
+      "3": "3,氯吡格雷片,75mg,10mg,qd,30天"
+    },
+    "N11_外院处方.csv": {
+      "2": "2,止痛药（具体药名未附）,0.5g,0.5gg,qd,7天",
+      "3": "3,硝苯地平控释片,30mg,30mgmg,qd,30天"
+    },
+    "N11_本院医嘱.csv": {
+      "2": "2,止痛药物（成分待核）,0.5g,0.5gg,bid,7天"
+    },
+    "N12_外院处方.csv": {
+      "2": "2,消炎药（成分未注明）,0.25g,0.25gg,bid,7天",
+      "3": "3,依那普利片,10mg,10mgmg,bid,14天"
+    },
+    "N12_本院医嘱.csv": {
+      "2": "2,抗炎药（品种待核）,0.25g,0.25gg,tid,7天"
+    },
+    "N13_外院处方.csv": {
+      "2": "2,降压药（品种待核）,5mg,5mgmg,qd,14天",
+      "3": "3,罗红霉素片,150mg,150mgmg,bid,7天"
+    },
+    "N13_本院医嘱.csv": {
+      "2": "2,降压药物（具体未附）,5mg,5mgmg,bid,14天"
+    },
+    "N14_外院处方.csv": {
+      "2": "2,中药调理（方剂未附）,1g,1gg,bid,7天",
+      "3": "3,甲硝唑片,0.2g,0.4gg,tid,7天"
+    },
+    "N14_本院医嘱.csv": {
+      "2": "2,中药汤剂（方未附）,1g,1gg,bid,7天"
+    },
+    "N15_本院医嘱.csv": {
+      "2": "2,硝苯地平控释片,30mg,30mgmg,qd,30天",
+      "3": "3,依那普利片,10mg,10mgmg,bid,14天",
+      "4": "4,罗红霉素片,150mg,150mgmg,bid,7天"
+    },
+    "N16_本院医嘱.csv": {
+      "2": "2,依那普利片,10mg,10mgmg,bid,14天",
+      "3": "3,罗红霉素片,150mg,150mgmg,bid,7天",
+      "4": "4,甲硝唑片,0.2g,0.4gg,tid,7天"
+    },
+    "N17_本院医嘱.csv": {
+      "2": "2,罗红霉素片,150mg,150mgmg,bid,7天",
+      "3": "3,甲硝唑片,0.2g,0.4gg,tid,7天",
+      "4": "4,对乙酰氨基酚片,0.5g,0.5gg,prn,5天"
+    },
+    "N18_本院医嘱.csv": {
+      "2": "2,甲硝唑片,0.2g,0.4gg,tid,7天",
+      "3": "3,对乙酰氨基酚片,0.5g,0.5gg,prn,5天",
+      "4": "4,阿莫西林胶囊,0.25g,0.5gg,qd,7天"
+    },
+    "N19_出院带药.csv": {
+      "2": "2,阿莫西林胶囊,0.25g,0.5gg,qd,7天",
+      "3": "3,阿司匹林肠溶片,100mg,100mgmg,qd,30天"
+    },
+    "N19_本院医嘱.csv": {
+      "2": "2,氯吡格雷片,75mg,75mgmg,qd,30天"
+    },
+    "N20_出院带药.csv": {
+      "2": "2,阿托伐他汀钙片,20mg,20mgmg,qn,30天",
+      "3": "3,硝苯地平控释片,30mg,30mgmg,qd,30天"
+    },
+    "N20_本院医嘱.csv": {
+      "2": "2,辛伐他汀片,20mg,20mgmg,qn,30天"
+    },
+    "N21_外院处方.csv": {
+      "2": "2,红霉素软膏,1%,1g,bid,7天",
+      "3": "3,头孢呋辛酯片,0.25g,0.5gg,bid,7天"
+    },
+    "N21_本院医嘱.csv": {
+      "2": "2,莫匹罗星软膏,2%,1g,tid,7天"
+    },
+    "N22_外院处方.csv": {
+      "2": "2,左氧氟沙星滴眼液,0.5%,1ml,qid,5天",
+      "3": "3,左氧氟沙星片,0.5g,0.5gg,qd,7天"
+    },
+    "N22_本院医嘱.csv": {
+      "2": "2,阿昔洛韦滴眼液,1%,1ml,qid,5天"
+    },
+    "N23_外院处方.csv": {
+      "2": "2,院内协定方A（无公开依据）,1g,1g,qd,7天",
+      "3": "3,瑞舒伐他汀钙片,10mg,10mgmg,qn,30天"
+    },
+    "N23_本院医嘱.csv": {
+      "2": "2,缬沙坦胶囊,80mg,80mgmg,qd,30天"
+    },
+    "N24_外院处方.csv": {
+      "2": "2,院内协定方B（无公开依据）,1g,1g,qd,7天",
+      "3": "3,格列美脲片,2mg,2mgmg,qd,30天"
+    },
+    "N24_本院医嘱.csv": {
+      "2": "2,奥美拉唑肠溶胶囊,20mg,20mgmg,qd,14天"
+    },
+    "N25_外院处方.csv": {
+      "2": "2,中药饮片自拟方（无公开依据）,1g,1g,qd,7天",
+      "3": "3,美托洛尔缓释片,47.5mg,47.5mgmg,qd,30天"
+    },
+    "N25_本院医嘱.csv": {
+      "2": "2,头孢呋辛酯片,0.25g,0.5gg,bid,7天"
+    },
+    "P01_外院处方.csv": {
+      "2": "2,阿莫西林胶囊,0.25g,0.5gg,qd,7天",
+      "3": "3,缬沙坦胶囊,80mg,80mgmg,qd,30天"
+    },
+    "P01_本院医嘱.csv": {
+      "2": "2,阿莫西林胶囊,0.25g,0.5gg,qd,7天"
+    },
+    "P02_外院处方.csv": {
+      "2": "2,氨氯地平片,5mg,5mgmg,qd,14天",
+      "3": "3,奥美拉唑肠溶胶囊,20mg,20mgmg,qd,14天"
+    },
+    "P02_本院医嘱.csv": {
+      "2": "2,氨氯地平片,5mg,5mgmg,qd,14天"
+    },
+    "P03_外院处方.csv": {
+      "2": "2,阿托伐他汀钙片,20mg,20mgmg,qn,30天",
+      "3": "3,头孢呋辛酯片,0.25g,0.5gg,bid,7天"
+    },
+    "P03_本院医嘱.csv": {
+      "2": "2,阿托伐他汀钙片,20mg,20mgmg,qn,30天"
+    },
+    "P04_外院处方.csv": {
+      "2": "2,二甲双胍片,0.5g,0.5gg,tid,14天",
+      "3": "3,左氧氟沙星片,0.5g,0.5gg,qd,7天"
+    },
+    "P04_本院医嘱.csv": {
+      "2": "2,二甲双胍片,0.5g,0.5gg,tid,14天"
+    },
+    "P05_外院处方.csv": {
+      "2": "2,缬沙坦胶囊,80mg,80mgmg,qd,30天",
+      "3": "3,布洛芬缓释胶囊,0.3g,0.3gg,bid,5天"
+    },
+    "P05_本院医嘱.csv": {
+      "2": "2,缬沙坦胶囊,80mg,80mgmg,qd,30天"
+    },
+    "P06_外院处方.csv": {
+      "2": "2,奥美拉唑肠溶胶囊,20mg,20mgmg,qd,14天",
+      "3": "3,瑞舒伐他汀钙片,10mg,10mgmg,qn,30天"
+    },
+    "P06_本院医嘱.csv": {
+      "2": "2,奥美拉唑肠溶胶囊,20mg,20mgmg,qd,14天"
+    },
+    "P07_外院处方.csv": {
+      "2": "2,头孢呋辛酯片,0.25g,0.5gg,bid,7天",
+      "3": "3,格列美脲片,2mg,2mgmg,qd,30天"
+    },
+    "P07_本院医嘱.csv": {
+      "2": "2,头孢呋辛酯片,0.25g,0.5gg,bid,7天"
+    },
+    "P08_外院处方.csv": {
+      "2": "2,左氧氟沙星片,0.5g,0.5gg,qd,7天",
+      "3": "3,美托洛尔缓释片,47.5mg,47.5mgmg,qd,30天"
+    },
+    "P08_本院医嘱.csv": {
+      "2": "2,左氧氟沙星片,0.5g,0.5gg,qd,7天"
+    },
+    "P09_外院处方.csv": {
+      "2": "2,布洛芬缓释胶囊,0.3g,0.3gg,bid,5天",
+      "3": "3,氯吡格雷片,75mg,75mgmg,qd,30天"
+    },
+    "P09_本院医嘱.csv": {
+      "2": "2,布洛芬缓释胶囊,0.3g,0.3gg,bid,5天"
+    },
+    "P10_外院处方.csv": {
+      "2": "2,瑞舒伐他汀钙片,10mg,10mgmg,qn,30天",
+      "3": "3,阿司匹林肠溶片,100mg,100mgmg,qd,30天"
+    },
+    "P10_本院医嘱.csv": {
+      "2": "2,瑞舒伐他汀钙片,10mg,10mgmg,qn,30天"
+    },
+    "P11_外院处方.csv": {
+      "2": "2,格列美脲片,2mg,2mgmg,qd,30天",
+      "3": "3,辛伐他汀片,20mg,20mgmg,qn,30天"
+    },
+    "P11_本院医嘱.csv": {
+      "2": "2,格列美脲片,2mg,2mgmg,qd,30天"
+    },
+    "P12_外院处方.csv": {
+      "2": "2,美托洛尔缓释片,47.5mg,47.5mgmg,qd,30天",
+      "3": "3,硝苯地平控释片,30mg,30mgmg,qd,30天"
+    },
+    "P12_本院医嘱.csv": {
+      "2": "2,美托洛尔缓释片,47.5mg,47.5mgmg,qd,30天"
+    },
+    "P13_外院处方.csv": {
+      "2": "2,氯吡格雷片,75mg,75mgmg,qd,30天",
+      "3": "3,依那普利片,10mg,10mgmg,bid,14天"
+    },
+    "P13_本院医嘱.csv": {
+      "2": "2,氯吡格雷片,75mg,75mgmg,qd,30天"
+    },
+    "P14_外院处方.csv": {
+      "2": "2,阿司匹林肠溶片,100mg,100mgmg,qd,30天",
+      "3": "3,罗红霉素片,150mg,150mgmg,bid,7天"
+    },
+    "P14_本院医嘱.csv": {
+      "2": "2,阿司匹林肠溶片,100mg,100mgmg,qd,30天"
+    },
+    "P15_外院处方.csv": {
+      "2": "2,辛伐他汀片,20mg,20mgmg,qn,30天",
+      "3": "3,甲硝唑片,0.2g,0.4gg,tid,7天"
+    },
+    "P15_本院医嘱.csv": {
+      "2": "2,辛伐他汀片,20mg,20mgmg,qn,30天"
+    },
+    "P16_外院处方.csv": {
+      "2": "2,硝苯地平控释片,30mg,30mgmg,qd,30天",
+      "3": "3,对乙酰氨基酚片,0.5g,0.5gg,prn,5天"
+    },
+    "P16_本院医嘱.csv": {
+      "2": "2,硝苯地平控释片,30mg,30mgmg,qd,30天"
+    },
+    "P17_外院处方.csv": {
+      "2": "2,依那普利片,10mg,10mgmg,bid,14天",
+      "3": "3,阿莫西林胶囊,0.25g,0.5gg,qd,7天"
+    },
+    "P17_本院医嘱.csv": {
+      "2": "2,依那普利片,10mg,10mgmg,bid,14天"
+    },
+    "P18_外院处方.csv": {
+      "2": "2,罗红霉素片,150mg,150mgmg,bid,7天",
+      "3": "3,氨氯地平片,5mg,5mgmg,qd,14天"
+    },
+    "P18_本院医嘱.csv": {
+      "2": "2,罗红霉素片,150mg,150mgmg,bid,7天"
+    },
+    "P19_外院处方.csv": {
+      "2": "2,甲硝唑片,0.2g,0.4gg,tid,7天",
+      "3": "3,阿托伐他汀钙片,20mg,20mgmg,qn,30天"
+    },
+    "P19_本院医嘱.csv": {
+      "2": "2,甲硝唑片,0.2g,0.4gg,tid,7天"
+    },
+    "P20_外院处方.csv": {
+      "2": "2,对乙酰氨基酚片,0.5g,0.5gg,prn,5天",
+      "3": "3,二甲双胍片,0.5g,0.5gg,tid,14天"
+    },
+    "P20_本院医嘱.csv": {
+      "2": "2,对乙酰氨基酚片,0.5g,0.5gg,prn,5天"
+    },
+    "P21_外院处方.csv": {
+      "2": "2,阿莫西林胶囊,0.25g,0.5gg,qd,7天",
+      "3": "3,缬沙坦胶囊,80mg,80mgmg,qd,30天"
+    },
+    "P21_本院医嘱.csv": {
+      "2": "2,阿莫西林胶囊,0.25g,0.5gg,qd,7天"
+    },
+    "P22_外院处方.csv": {
+      "2": "2,氨氯地平片,5mg,5mgmg,qd,14天",
+      "3": "3,奥美拉唑肠溶胶囊,20mg,20mgmg,qd,14天"
+    },
+    "P22_本院医嘱.csv": {
+      "2": "2,氨氯地平片,5mg,5mgmg,qd,14天"
+    },
+    "P23_外院处方.csv": {
+      "2": "2,阿托伐他汀钙片,20mg,20mgmg,qn,30天",
+      "3": "3,头孢呋辛酯片,0.25g,0.5gg,bid,7天"
+    },
+    "P23_本院医嘱.csv": {
+      "2": "2,阿托伐他汀钙片,20mg,20mgmg,qn,30天"
+    },
+    "P24_外院处方.csv": {
+      "2": "2,氨氯地平片,5mg,5mgmg,qd,14天",
+      "3": "3,奥美拉唑肠溶胶囊,20mg,20mgmg,qd,14天"
+    },
+    "P24_本院医嘱.csv": {
+      "2": "2,络活喜,5mg,5mgmg,qd,14天"
+    },
+    "SEED-rx-001_本院医嘱.csv": {
+      "2": "2,二甲双胍片,0.5g,0.5gg,tid,14天",
+      "3": "3,头孢呋辛酯片,0.25g,0.5gg,bid,7天",
+      "4": "4,瑞舒伐他汀钙片,10mg,10mgmg,qn,30天"
+    },
+    "SEED-rx-002_本院医嘱.csv": {
+      "2": "2,缬沙坦胶囊,80mg,80mgmg,qd,30天",
+      "3": "3,左氧氟沙星片,0.5g,0.5gg,qd,7天",
+      "4": "4,格列美脲片,2mg,2mgmg,qd,30天"
+    },
+    "SEED-rx-003_本院医嘱.csv": {
+      "2": "2,奥美拉唑肠溶胶囊,20mg,20mgmg,qd,14天",
+      "3": "3,布洛芬缓释胶囊,0.3g,0.3gg,bid,5天",
+      "4": "4,美托洛尔缓释片,47.5mg,47.5mgmg,qd,30天"
+    },
+    "SEED-rx-004_本院医嘱.csv": {
+      "2": "2,头孢呋辛酯片,0.25g,0.5gg,bid,7天",
+      "3": "3,瑞舒伐他汀钙片,10mg,10mgmg,qn,30天",
+      "4": "4,氯吡格雷片,75mg,75mgmg,qd,30天"
+    },
+    "SEED-rx-005_本院医嘱.csv": {
+      "2": "2,左氧氟沙星片,0.5g,0.5gg,qd,7天",
+      "3": "3,格列美脲片,2mg,2mgmg,qd,30天",
+      "4": "4,阿司匹林肠溶片,100mg,100mgmg,qd,30天"
+    },
+    "SEED-rx-006_本院医嘱.csv": {
+      "2": "2,布洛芬缓释胶囊,0.3g,0.3gg,bid,5天",
+      "3": "3,美托洛尔缓释片,47.5mg,47.5mgmg,qd,30天",
+      "4": "4,辛伐他汀片,20mg,20mgmg,qn,30天"
+    },
+    "SEED-rx-007_本院医嘱.csv": {
+      "2": "2,瑞舒伐他汀钙片,10mg,10mgmg,qn,30天",
+      "3": "3,氯吡格雷片,75mg,75mgmg,qd,30天",
+      "4": "4,硝苯地平控释片,30mg,30mgmg,qd,30天"
+    },
+    "SEED-rx-008_本院医嘱.csv": {
+      "2": "2,格列美脲片,2mg,2mgmg,qd,30天",
+      "3": "3,阿司匹林肠溶片,100mg,100mgmg,qd,30天",
+      "4": "4,依那普利片,10mg,10mgmg,bid,14天"
+    },
+    "SEED-rx-009_本院医嘱.csv": {
+      "2": "2,美托洛尔缓释片,47.5mg,47.5mgmg,qd,30天",
+      "3": "3,辛伐他汀片,20mg,20mgmg,qn,30天",
+      "4": "4,罗红霉素片,150mg,150mgmg,bid,7天"
+    },
+    "SEED-rx-010_本院医嘱.csv": {
+      "2": "2,氯吡格雷片,75mg,75mgmg,qd,30天",
+      "3": "3,硝苯地平控释片,30mg,30mgmg,qd,30天",
+      "4": "4,甲硝唑片,0.2g,0.4gg,tid,7天"
+    }
+  }
+}

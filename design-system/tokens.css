@@ -1,0 +1,87 @@
+/* 自动生成，请勿手改：python scripts/sync_tokens.py */
+/* 真源：design-system/tokens.json —— 终端与 XLSX 审查表读的是同一份令牌 */
+
+:root {
+  --color-primary: #0B6E99;
+  --color-primary-dark: #07506F;
+  --color-primary-light: #E3F0F7;
+  --color-on-primary: #FFFFFF;
+  --color-danger: #B42318;
+  --color-warning: #B54708;
+  --color-success: #067647;
+  --color-info: #175CD3;
+  --color-on-semantic: #FFFFFF;
+  --color-page: #F7F8F8;
+  --color-surface: #FFFFFF;
+  --color-border: #E3E7EA;
+  --color-text: #1A1F24;
+  --color-text-muted: #5B6670;
+  --color-text-placeholder: #98A2AC;
+  --color-disabled-bg: #EFF2F4;
+  --text-2xs: 0.6875rem;
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-base: 0.875rem;
+  --text-lg: 1rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.625rem;
+  --text-3xl: 2rem;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --line-height-heading: 1.25;
+  --line-height-body: 1.5;
+  --line-height-table: 1.35;
+  --line-height-metric: 1.1;
+  --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "HarmonyOS Sans SC", "Source Han Sans SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --font-numeric: tabular-nums;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-pill: 999px;
+  --shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.05);
+  --shadow-md: 0 4px 6px rgba(16, 24, 40, 0.10);
+  --shadow-lg: 0 10px 15px rgba(16, 24, 40, 0.10);
+  --dur-1: 120ms;
+  --dur-2: 180ms;
+  --dur-3: 240ms;
+  --dur-4: 320ms;
+  --ease-enter: cubic-bezier(.2, .8, .2, 1);
+  --ease-exit: cubic-bezier(.4, 0, 1, 1);
+  --ease-move: ease-in-out;
+  --table-header-h: 2.5rem;
+  --table-row-h: 2.25rem;
+  --table-row-h-compact: 2rem;
+  --table-row-h-clickable: 2.75rem;
+  --ring: var(--color-primary);
+}
+
+/* 焦点必须可见：禁止用 outline:none 了事（uis/UI_BASELINE.md 第五节） */
+:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+/* 数值列等宽对齐，否则数字会跳字 */
+.numeric, table td.numeric, table th.numeric {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 降级：系统要求减少动效时，时长归零 */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-1: 0ms;
+    --dur-2: 0ms;
+    --dur-3: 0ms;
+    --dur-4: 0ms;
+  }
+}

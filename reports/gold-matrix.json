@@ -1,0 +1,326 @@
+{
+  "attribution": {
+    "by_rule": [
+      {
+        "basis_clause": "第十五条（一）5",
+        "basis_file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "basis_text": "《医疗机构处方审核规范》国卫办医发〔2018〕14号 第十五条（一）5",
+        "fn": 1,
+        "fp": 1,
+        "rule_id": "C1"
+      },
+      {
+        "basis_clause": "第十五条（一）7",
+        "basis_file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "basis_text": "《医疗机构处方审核规范》国卫办医发〔2018〕14号 第十五条（一）7",
+        "fn": 0,
+        "fp": 0,
+        "rule_id": "A1"
+      },
+      {
+        "basis_clause": "第十五条（一）3",
+        "basis_file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "basis_text": "《医疗机构处方审核规范》国卫办医发〔2018〕14号 第十五条（一）3",
+        "fn": 0,
+        "fp": 0,
+        "rule_id": "C2"
+      },
+      {
+        "basis_clause": "第十七条（十二）",
+        "basis_file": "domain/corpus/prescribing/rx_comment_spec_2010_医院处方点评管理规范试行.html",
+        "basis_text": "《医院处方点评管理规范（试行）》卫医管发〔2010〕28号 第十七条（十二）",
+        "fn": 0,
+        "fp": 0,
+        "rule_id": "D1"
+      },
+      {
+        "basis_clause": "第十四条（三）3；点评规范第十七条（十一）",
+        "basis_file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "basis_text": "《医疗机构处方审核规范》国卫办医发〔2018〕14号 第十四条（三）3；点评规范第十七条（十一）",
+        "fn": 0,
+        "fp": 0,
+        "rule_id": "D2"
+      },
+      {
+        "basis_clause": "第十四条（三）5；点评规范第十七条（八）",
+        "basis_file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "basis_text": "《医疗机构处方审核规范》国卫办医发〔2018〕14号 第十四条（三）5；点评规范第十七条（八）",
+        "fn": 0,
+        "fp": 0,
+        "rule_id": "D3"
+      },
+      {
+        "basis_clause": "第十七条（七）",
+        "basis_file": "domain/corpus/prescribing/rx_comment_spec_2010_医院处方点评管理规范试行.html",
+        "basis_text": "《医院处方点评管理规范（试行）》卫医管发〔2010〕28号 第十七条（七）",
+        "fn": 0,
+        "fp": 0,
+        "rule_id": "D4"
+      },
+      {
+        "basis_clause": "第十七条（十）",
+        "basis_file": "domain/corpus/prescribing/rx_comment_spec_2010_医院处方点评管理规范试行.html",
+        "basis_text": "《医院处方点评管理规范（试行）》卫医管发〔2010〕28号 第十七条（十）",
+        "fn": 0,
+        "fp": 0,
+        "rule_id": "D5"
+      },
+      {
+        "basis_clause": "第十七条（十三）；规则体系§3",
+        "basis_file": "domain/corpus/prescribing/rx_comment_spec_2010_医院处方点评管理规范试行.html",
+        "basis_text": "《医院处方点评管理规范（试行）》卫医管发〔2010〕28号 第十七条（十三）；规则体系§3",
+        "fn": 0,
+        "fp": 0,
+        "rule_id": "D6"
+      },
+      {
+        "basis_clause": "§4 / §5",
+        "basis_file": "domain/dictionaries/医保编码规则_ICD与药品.md",
+        "basis_text": "《医保编码规则：疾病诊断、手术操作、药品》医保发〔2019〕55号附件 §4 / §5",
+        "fn": 0,
+        "fp": 0,
+        "rule_id": "E1"
+      },
+      {
+        "basis_clause": "§5",
+        "basis_file": "domain/dictionaries/医保编码规则_ICD与药品.md",
+        "basis_text": "《医保编码规则：疾病诊断、手术操作、药品》医保发〔2019〕55号附件 §5",
+        "fn": 0,
+        "fp": 0,
+        "rule_id": "E2"
+      },
+      {
+        "basis_clause": "第十五条（一）4；点评规范第十八条（三）",
+        "basis_file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "basis_text": "《医疗机构处方审核规范》国卫办医发〔2018〕14号 第十五条（一）4；点评规范第十八条（三）",
+        "fn": 0,
+        "fp": 0,
+        "rule_id": "F1"
+      },
+      {
+        "basis_clause": "第十五条（一）2",
+        "basis_file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "basis_text": "《医疗机构处方审核规范》国卫办医发〔2018〕14号 第十五条（一）2",
+        "fn": 0,
+        "fp": 0,
+        "rule_id": "S2"
+      }
+    ],
+    "note": "统计只覆盖已落盘规则的实测误判/漏判；未落盘规则按 spec.md 的依据条款列出，误判与漏判计数为 0，不计入五个数分母。本任务不改规则表。",
+    "worst_three": [
+      {
+        "basis_clause": "第十五条（一）5",
+        "basis_file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "basis_text": "《医疗机构处方审核规范》国卫办医发〔2018〕14号 第十五条（一）5",
+        "fn": 1,
+        "fp": 1,
+        "rule_id": "C1"
+      },
+      {
+        "basis_clause": "第十五条（一）3",
+        "basis_file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "basis_text": "《医疗机构处方审核规范》国卫办医发〔2018〕14号 第十五条（一）3",
+        "fn": 0,
+        "fp": 0,
+        "note": "跨机构剂量冲突，尚未落盘；无实际误判统计",
+        "rule_id": "C2"
+      },
+      {
+        "basis_clause": "第六条",
+        "basis_file": "domain/corpus/prescribing/rx_review_spec_full_医疗机构处方审核规范全文转载.html",
+        "basis_text": "《医疗机构处方审核规范》国卫办医发〔2018〕14号 第六条",
+        "fn": 0,
+        "fp": 0,
+        "note": "相互作用，列入判不了清单，须人工审核；无实际误判统计",
+        "rule_id": "S5b"
+      }
+    ]
+  },
+  "counts": {
+    "abstention_correct": 25,
+    "abstention_required": 25,
+    "adjudications": 180,
+    "cases": 60,
+    "evidence_refs": 48,
+    "findings": 24,
+    "fixture_evidence_total": 85,
+    "fixture_evidence_valid": 85,
+    "fn": 1,
+    "fp": 1,
+    "negatives": 36,
+    "positives": 24,
+    "seeds": 10,
+    "tn": 35,
+    "tp": 23
+  },
+  "evaluation_protocol": "内核自动决策为二值：有 finding 记 flagged，无 finding 记 cleared。人工 cleared/undecidable/out_of_scope 三态均按不得自动命中对拍；后两类另计入拒判率分母。依据正确率按全部命中 finding 统计，证据定位率按全部 finding 的 evidence_refs 统计。",
+  "false_negatives": [
+    {
+      "actual_basis": "无（规则未命中）",
+      "actual_verdict": "cleared",
+      "case_id": "P24",
+      "difference_reason": "归一错",
+      "expected_basis": "《医疗机构处方审核规范》国卫办医发〔2018〕14号 第十五条（一）5",
+      "expected_verdict": "flagged",
+      "intent": "c1_brand_gap",
+      "note": "标注应命中，引擎未命中；核对成分归一与算子输入",
+      "rule_id": "C1"
+    }
+  ],
+  "false_positives": [
+    {
+      "actual_basis": "《医疗机构处方审核规范》国卫办医发〔2018〕14号 第十五条（一）5",
+      "actual_verdict": "flagged",
+      "case_id": "F01",
+      "difference_reason": "标注争议",
+      "expected_basis": "无（合理重复给药，C1 规则不适用）",
+      "expected_verdict": "cleared",
+      "intent": "reasonable_repeat_cross_org",
+      "note": "标注不应命中，引擎自动命中；依据条款与人工裁定不符",
+      "rule_id": "C1"
+    }
+  ],
+  "gate": {
+    "failures": [],
+    "passed": true
+  },
+  "metrics": {
+    "abstention_rate": 1.0,
+    "basis_accuracy": 0.958333,
+    "evidence_localization_rate": 1.0,
+    "precision": 0.958333,
+    "recall": 0.958333
+  },
+  "ruleset": {
+    "fingerprint": "3e155730671702e9",
+    "rule_ids": [
+      "C1",
+      "C2",
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6",
+      "E1",
+      "E2",
+      "A1",
+      "S2",
+      "F1"
+    ],
+    "version": "2026.11.18-2"
+  },
+  "seed_parity": {
+    "coverage_gap": "10 条官方种子只覆盖特殊药品量限一类，跨机构重复、剂量、适应证、相互作用等规则无官方种子可比",
+    "rows": [
+      {
+        "case_id": "SEED-rx-001",
+        "coverage_gap": "10 条官方种子只覆盖特殊药品量限一类，跨机构重复、剂量、适应证、相互作用等规则无官方种子可比",
+        "engine_findings": 0,
+        "gold_case_id": "SEED-rx-001",
+        "gold_expected_verdict": "out_of_scope",
+        "seed_basis": "特殊药品处方量限 §3",
+        "seed_case_id": "rx-001",
+        "seed_expect_block": "{\"拦截\": true, \"规则\": \"门(急)诊一般患者麻醉药品注射剂每张处方为1次常用量，3日量超限\"}"
+      },
+      {
+        "case_id": "SEED-rx-002",
+        "coverage_gap": "10 条官方种子只覆盖特殊药品量限一类，跨机构重复、剂量、适应证、相互作用等规则无官方种子可比",
+        "engine_findings": 0,
+        "gold_case_id": "SEED-rx-002",
+        "gold_expected_verdict": "out_of_scope",
+        "seed_basis": "特殊药品处方量限 §3",
+        "seed_case_id": "rx-002",
+        "seed_expect_block": "{\"拦截\": false, \"规则\": \"癌症疼痛患者控缓释制剂不超过15日常用量，合规\"}"
+      },
+      {
+        "case_id": "SEED-rx-003",
+        "coverage_gap": "10 条官方种子只覆盖特殊药品量限一类，跨机构重复、剂量、适应证、相互作用等规则无官方种子可比",
+        "engine_findings": 0,
+        "gold_case_id": "SEED-rx-003",
+        "gold_expected_verdict": "out_of_scope",
+        "seed_basis": "审核三层次 §1-2",
+        "seed_case_id": "rx-003",
+        "seed_expect_block": "{\"拦截\": true, \"规则\": \"规范性审核：用法用量表述须清楚，不得用「遵医嘱」含糊字句\"}"
+      },
+      {
+        "case_id": "SEED-rx-004",
+        "coverage_gap": "10 条官方种子只覆盖特殊药品量限一类，跨机构重复、剂量、适应证、相互作用等规则无官方种子可比",
+        "engine_findings": 0,
+        "gold_case_id": "SEED-rx-004",
+        "gold_expected_verdict": "out_of_scope",
+        "seed_basis": "适宜性审核七项 §1-3",
+        "seed_case_id": "rx-004",
+        "seed_expect_block": "{\"拦截\": true, \"规则\": \"适宜性审核第1项：规定必须做皮试的药品，未注明过敏试验及结果判定\"}"
+      },
+      {
+        "case_id": "SEED-rx-005",
+        "coverage_gap": "10 条官方种子只覆盖特殊药品量限一类，跨机构重复、剂量、适应证、相互作用等规则无官方种子可比",
+        "engine_findings": 0,
+        "gold_case_id": "SEED-rx-005",
+        "gold_expected_verdict": "out_of_scope",
+        "seed_basis": "适宜性审核七项 §1-3",
+        "seed_case_id": "rx-005",
+        "seed_expect_block": "{\"拦截\": true, \"规则\": \"适宜性审核第5项：重复给药现象\"}"
+      },
+      {
+        "case_id": "SEED-rx-006",
+        "coverage_gap": "10 条官方种子只覆盖特殊药品量限一类，跨机构重复、剂量、适应证、相互作用等规则无官方种子可比",
+        "engine_findings": 0,
+        "gold_case_id": "SEED-rx-006",
+        "gold_expected_verdict": "out_of_scope",
+        "seed_basis": "特殊药品处方量限 §3",
+        "seed_case_id": "rx-006",
+        "seed_expect_block": "{\"拦截\": false, \"规则\": \"精二药品一般不超过7日常用量，合规\"}"
+      },
+      {
+        "case_id": "SEED-rx-007",
+        "coverage_gap": "10 条官方种子只覆盖特殊药品量限一类，跨机构重复、剂量、适应证、相互作用等规则无官方种子可比",
+        "engine_findings": 0,
+        "gold_case_id": "SEED-rx-007",
+        "gold_expected_verdict": "out_of_scope",
+        "seed_basis": "特殊药品处方量限 §3",
+        "seed_case_id": "rx-007",
+        "seed_expect_block": "{\"拦截\": true, \"规则\": \"精二超过7日常用量且延长未注明理由\"}"
+      },
+      {
+        "case_id": "SEED-rx-008",
+        "coverage_gap": "10 条官方种子只覆盖特殊药品量限一类，跨机构重复、剂量、适应证、相互作用等规则无官方种子可比",
+        "engine_findings": 0,
+        "gold_case_id": "SEED-rx-008",
+        "gold_expected_verdict": "out_of_scope",
+        "seed_basis": "适宜性审核七项 §1-3；此案例演示「系统筛出转人工」流程",
+        "seed_case_id": "rx-008",
+        "seed_expect_block": "{\"拦截\": true, \"规则\": \"适宜性审核第2项：处方用药与临床诊断的相符性存疑须人工复核（硝酸甘油适应症为心绞痛，若以降压为目的属不相符）\"}"
+      },
+      {
+        "case_id": "SEED-rx-009",
+        "coverage_gap": "10 条官方种子只覆盖特殊药品量限一类，跨机构重复、剂量、适应证、相互作用等规则无官方种子可比",
+        "engine_findings": 0,
+        "gold_case_id": "SEED-rx-009",
+        "gold_expected_verdict": "out_of_scope",
+        "seed_basis": "处方管理办法 §45（处方审核规范 §3 尾段）",
+        "seed_case_id": "rx-009",
+        "seed_expect_block": "{\"拦截\": true, \"规则\": \"超常处方3次以上且无正当理由应提出警告并限制处方权\"}"
+      },
+      {
+        "case_id": "SEED-rx-010",
+        "coverage_gap": "10 条官方种子只覆盖特殊药品量限一类，跨机构重复、剂量、适应证、相互作用等规则无官方种子可比",
+        "engine_findings": 0,
+        "gold_case_id": "SEED-rx-010",
+        "gold_expected_verdict": "out_of_scope",
+        "seed_basis": "特殊药品处方量限 §3",
+        "seed_case_id": "rx-010",
+        "seed_expect_block": "{\"拦截\": false, \"规则\": \"住院患者麻醉药品逐日开具为1日常用量，合规\"}"
+      }
+    ],
+    "seeds": 10
+  },
+  "thresholds": {
+    "abstention_rate": 0.8,
+    "basis_accuracy": 0.9,
+    "evidence_localization_rate": 0.99,
+    "precision": 0.9,
+    "recall": 0.85
+  }
+}

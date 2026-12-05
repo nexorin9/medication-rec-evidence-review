@@ -1,0 +1,43 @@
+# 运行时与敏感文件
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+node_modules/
+target/
+dist/
+build/
+coverage/
+.next/
+data/
+logs/
+tmp/
+temp/
+.cache/
+# 外置药品字典是交付数据，不是运行时 data/ 产物，必须随仓库发布
+!src/rxrec/normalize/data/
+!src/rxrec/normalize/data/drug_dict.csv
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.pyc
+*.pyo
+*.log
+*.tmp
+*.temp
+
+# 打包产物
+*.egg-info/
+.eggs/
+out/
+pip-wheel-metadata/
+
+# round 元数据（不属于本项目）
+score.json
+
+# 说明：qrcode.jpg 必须随仓库发布，不得在此排除
+
+# 测试基准缓存
+.benchmarks/

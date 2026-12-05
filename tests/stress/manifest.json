@@ -1,0 +1,13 @@
+{
+  "duplicate_rows": 300,
+  "external_rx_rows": 2000,
+  "is_ground_truth": false,
+  "lab_json_items": 500,
+  "note": "生成器产物只做压力与鲁棒性，不进 tests/gold/、不用于声称准确率",
+  "public_seed_note": "未请求公开种子（默认断网模式）",
+  "public_seeds": 0,
+  "sample_files": 5,
+  "seed": 20261118,
+  "stress_files": 3,
+  "total_bytes": 154784
+}

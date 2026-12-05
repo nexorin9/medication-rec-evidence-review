@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "medication-rec-evidence-review"
+version = "0.1.0"
+description = "跨机构用药重整依据审查系统 —— 外院处方与本院医嘱逐条比对，每条结论带用药审核依据条款与原文行号"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "ChaosForge" }]
+keywords = ["hospital", "medication-reconciliation", "prescription-review", "evidence"]
+dependencies = [
+    "click>=8.1",
+    "requests>=2.28",
+    "openpyxl>=3.1",
+    "jsonschema>=4.17",
+    "pydantic>=2.0",
+    "rich>=13.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+
+[project.scripts]
+rxrec = "rxrec.cli.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+rxrec = ["render/tokens.json", "normalize/data/drug_dict.csv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+filterwarnings = ["ignore::DeprecationWarning"]

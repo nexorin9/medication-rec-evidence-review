@@ -1,0 +1,16 @@
+{
+  "patient_ref": "PX-2026-0011",
+  "batch_ref": "B-20261118-01",
+  "files": {
+    "外院处方_脱敏样例.xlsx": {
+      "source_org_code": "EXT-037",
+      "source_org_name": "××市第一人民医院",
+      "source_type": "external_rx_file"
+    },
+    "本院医嘱导出.csv": {
+      "source_org_code": "LOCAL",
+      "source_org_name": "本院",
+      "source_type": "local_order_file"
+    }
+  }
+}
